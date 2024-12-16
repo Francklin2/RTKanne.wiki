@@ -1,0 +1,6 @@
+Welcome to the RTKanne wiki!  (It will be available in English too
+
+Le projet RTKanne est développé pour permettre aux applications de navigation piéton pour aveugles et malvoyants sur Android et IOS  d'obtenir une position précise a une dizaine de centimètres près grâce au système RTK. Le récepteur GNSS utilise le bluetooth pour communiquer avec le smartphone, ce modèle de récepteur Ublox ZED-F9R utilise aussi un gyroscope et un accéléromètre pour compenser les pertes de signal satellite en milieu difficile. 
+
+Ce Wiki vous permettra de configurer le récepteur ZED-F9R pour qu'il communique correctement avec le module bluetooth et les application Android et IOS et aussi a configurer l'application Blutooth GNSS sur Android et les applications IOS avec les paramètres du serveur de corrections Ntrip de centipede.fr (vous pouvez aussi utiliser d'autres serveurs)     
+
