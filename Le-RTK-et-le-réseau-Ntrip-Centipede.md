@@ -24,4 +24,4 @@ Voici les paramètres a utiliser pour la configuration Ntrip de Centipede dans l
 - Mdp: centipede
 - Format: RTCM3      
 
-Pour plus d'informations, vous pouvez explorer le site de centipede et leur forum 
+Pour plus d'informations, vous pouvez explorer le site de [Centipede](https://docs.centipede.fr) et leur [forum](https://forum.geocommuns.fr/c/rtk-centipede/18) 
