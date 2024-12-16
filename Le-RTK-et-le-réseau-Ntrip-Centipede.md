@@ -14,9 +14,9 @@ Voici les paramètres a utiliser pour la configuration Ntrip de Centipede dans l
 Adresse caster: caster.centipede.fr
 Port: 2101
 Point de montage (Mountpoint) à choisir en fonction de votre situation, regarder sur https://centipede.fr/
-Fonctionne sans login mot de passe, ou avec :
+Fonctionne sans login mot de passe, ou avec 
 Login: centipede
 Mdp: centipede
-Format: RTCM3       
+Format: RTCM3      
 
 Pour plus d'informations, vous pouvez explorer le site de centipede et leur forum 
