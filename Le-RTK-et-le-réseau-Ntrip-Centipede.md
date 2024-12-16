@@ -11,12 +11,17 @@ Le réseau [Centipede](https://docs.centipede.fr) est un réseau Ntrip open sour
 
 Voici les paramètres a utiliser pour la configuration Ntrip de Centipede dans les applications
 
-Adresse caster: caster.centipede.fr
-Port: 2101
-Point de montage (Mountpoint) à choisir en fonction de votre situation, regarder sur https://centipede.fr/
-Fonctionne sans login mot de passe, ou avec 
-Login: centipede
-Mdp: centipede
-Format: RTCM3      
+- Adresse caster: caster.centipede.fr
+
+- Port: 2101
+
+- Point de montage (Mountpoint) à choisir en fonction de votre situation, regarder sur https://centipede.fr/
+
+- Fonctionne sans login mot de passe, ou avec 
+
+- Login: centipede
+
+- Mdp: centipede
+- Format: RTCM3      
 
 Pour plus d'informations, vous pouvez explorer le site de centipede et leur forum 
