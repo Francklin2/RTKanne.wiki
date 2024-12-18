@@ -8,3 +8,5 @@ Boutons de connexion et vitesse de port (en bas, cliquer sur les petites flèche
 Une fois la connexion établie vous devez voir des satellites apparaitre a droite
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/Connected.JPG)
 
+Vous pouvez utiliser un fichier pour configurer automatiquement le ZED-F9R en allant sur Tool>Configure receiver, il faut selectionner le fichier de configuration et ensuite cliquer sur
+
