@@ -29,5 +29,5 @@ Vous devez aussi vérifier que toutes les constellations de satellites sont acti
 Le mode de navigation est l'algorythme correspondant au type de véhicule et sa plage de vitesse afin de mieux calculer sa position, par défaut il peut être sur avion ou voiture, pour notre usage nous allons choisir dans le menu NAV, le paramètre Dynamic model et le passer en mode piéton(pedestrian), cliquer sur SEND pour valider
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/Nav.JPG)
 
-Pour finir nous allons ajouter les messages NMEA qui seront nécessaires pour certaines applications, comme la précision de la position, le nombre de satellites en vue et actifs. Il faut aller dans le menu MSG et rechercher NMEA GSV et NMEA GST
+Pour finir nous allons ajouter les messages NMEA qui seront nécessaires pour certaines applications, comme la précision de la position, le nombre de satellites en vue et actifs. Il faut aller dans le menu MSG et rechercher NMEA GxGSV et NMEA GxGST, une fois sur ces paramètres il faudra cocher les cases des ports UART1 et UART2 (on peut cocher tous les ports), il faut cliquer sur SEND avant de passer de NMEA GxGST a NMEA GxGSV
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/MSG.JPG) 
