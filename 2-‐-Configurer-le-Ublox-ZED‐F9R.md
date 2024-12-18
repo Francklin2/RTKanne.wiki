@@ -16,5 +16,6 @@ Attention, les fichiers de configuration correspondent a un firmware et peuvent 
 
 ### Configuration manuelle du ZED-F9R
 
-Pour accéder au paramètres du récepteur il fausser par le menu View>Configuration après avoir connecté le récepteur au bon port com et a la bonne vitesse, en premier nous allons dans le menu PRT changer la vitesse du port com a 115200 bauds et vérifier que les données échangées sur le port TX1/RX1 sont sur
+Pour accéder au paramètres du récepteur il fausser par le menu View>Configuration après avoir connecté le récepteur au bon port com et a la bonne vitesse, en premier nous allons dans le menu PRT changer la vitesse du port com baudrate a 115200 bauds et vérifier que les données échangées sur le port UART 1 sont sur Protocom out: 0+1 UBX+NMEA et Protocol in: 0+1+5 UBX+NMEA+RTCM3
+Pour valider les paramètres, il faut cliquer sur SEND en bas a gauche. 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/PRT.JPG) 
