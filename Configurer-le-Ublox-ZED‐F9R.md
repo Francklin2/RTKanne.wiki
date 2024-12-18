@@ -4,3 +4,6 @@ Le ZED-F9R se connecte a l'ordinateur via un cable USB-C et doit créer automati
 
 Boutons de connexion et vitesse de port (en bas, cliquer sur les petites flèches pour afficher le choix des ports com et vitesses)
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/Connect.JPG)
+
+Une fois la connexion établie vous devez voir des satellites apparaitre a droite
+
