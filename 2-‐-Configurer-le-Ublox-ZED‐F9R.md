@@ -30,4 +30,4 @@ Le mode de navigation est l'algorythme correspondant au type de véhicule et sa 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/Nav.JPG)
 
 Pour finir nous allons ajouter les messages NMEA qui seront nécessaires pour certaines applications, comme la précision de la position, le nombre de satellites en vue et actifs. Il faut aller dans le menu MSG et rechercher NMEA GSV et NMEA GST
-![](https://github.com/Francklin2/RTKanne/blob/main/Images/Nav.JPG) 
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/MSG.JPG) 
