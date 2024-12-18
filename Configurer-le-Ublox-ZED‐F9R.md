@@ -6,4 +6,5 @@ Boutons de connexion et vitesse de port (en bas, cliquer sur les petites flèche
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/Connect.JPG)
 
 Une fois la connexion établie vous devez voir des satellites apparaitre a droite
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/Connected.JPG)
 
