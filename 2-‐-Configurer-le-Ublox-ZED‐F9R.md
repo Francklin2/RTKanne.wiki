@@ -19,3 +19,6 @@ Attention, les fichiers de configuration correspondent a un firmware et peuvent 
 Pour accéder au paramètres du récepteur il fausser par le menu View>Configuration après avoir connecté le récepteur au bon port com et a la bonne vitesse, en premier nous allons dans le menu PRT changer la vitesse du port com baudrate a 115200 bauds et vérifier que les données échangées sur le port UART 1 sont sur Protocom out: 0+1 UBX+NMEA et Protocol in: 0+1+5 UBX+NMEA+RTCM3
 Pour valider les paramètres, il faut cliquer sur SEND en bas a gauche. 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/PRT.JPG) 
+
+Lorsque l'on valide des paramètres avec SEND, cette configuration n'est pas sauvegardée si l'on éteins le récepteur, pour enregistrer les nouveaux réglages dans la mémoire du récepteur il faut aller dans le manu CFG et cliquer a nouveau sur SEND pour que la configuration soit chargée même si le récepteur a été mis hors tension. A chaque page de paramètres vous devez cliquer sur SEND pour valider, vous pouvez en changer plusieurs a la suite mais pour les garder en mémoire il faudra les sauvegarder avec le menu CFG avant de débrancher le récepteur
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/CFG.JPG)    
