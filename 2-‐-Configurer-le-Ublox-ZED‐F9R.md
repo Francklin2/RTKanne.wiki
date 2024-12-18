@@ -10,7 +10,11 @@ Une fois la connexion établie vous devez voir des satellites apparaitre a droit
 
 ### Configuration avec un fichier
 
-Vous pouvez utiliser un fichier pour configurer automatiquement le ZED-F9R en allant sur Tool>Configure receiver, il faut selectionner le fichier de configuration et ensuite cliquer sur Transférassiez file>>GNSS.
+Vous pouvez utiliser un fichier pour configurer automatiquement le ZED-F9R en allant sur Tools>Configure receiver, il faut selectionner le fichier de configuration et ensuite cliquer sur Transférassiez file>>GNSS.
 Attention, les fichiers de configuration correspondent a un firmware et peuvent être incompatible entre versions, il est souvent préférable de modifier manuellement la configuration du ZED-F9R (voir plus loin)
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/Receiver-configuration.JPG)
 
+### Configuration manuelle du ZED-F9R
+
+Pour accéder au paramètres du récepteur il fausser par le menu View>Configuration après avoir connecté le récepteur au bon port com et a la bonne vitesse, en premier nous allons dans le menu PRT changer la vitesse du port com a 115200 bauds et vérifier que les données échangées sur le port TX1/RX1 sont sur
+ 
