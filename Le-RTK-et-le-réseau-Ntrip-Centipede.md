@@ -7,8 +7,6 @@ Le RTK utilise 2 récepteurs GNSS pour améliorer la position de l'utilisateur, 
 
 ### Le réseau NTRIP Centipede
 
-![](https://docs.centipede.fr/assets/images/index/centipede_petit2.png)
-
 Le réseau [Centipede](https://docs.centipede.fr) est un réseau Ntrip open source et collaboratif, on peut l'utiliser gratuitement et collaborer en créant et partageant une nouvelle Base sur leur réseau si il n'y en a pas dans la région ( voir la [doc ici](https://docs.centipede.fr/docs/base/) ), Centipede a déjà une bonne couverture en France et certains pays d'Europe ( voir la carte sur leur [site](https://docs.centipede.fr) ). Comme il y a un grand nombre de bases appelées Mountpoint dans les paramètres Ntrip, Les applications proposent une option pour choisir automatiquement la plus proche et affichent la distance par rapport à la base, il est préférable d'activer cette option pour simplifier la configuration.
 
 Voici les paramètres a utiliser pour la configuration Ntrip de Centipede dans les applications
