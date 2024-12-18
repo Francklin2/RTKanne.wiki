@@ -26,5 +26,8 @@ Lorsque l'on valide des paramètres avec SEND, cette configuration n'est pas sau
 Vous devez aussi vérifier que toutes les constellations de satellites sont activées, allez dans le menu GNSS et vérifiez que les constellations GPS, Galileo, Glonass, SBAS et Beidou sont bien cochées (il peut y en avoir d'autres en plus), cliquer sur SEND pour valider
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/GNSS.JPG)  
 
-Le mode de navigation est l'algorythme correspondant au type de véhicule et sa plage de vitesse afin de mieux calculer sa position, par défaut il peut être sur avion ou voiture, pour notre usage nous allons choisir le mode piéton(pedestrian) qui se trouve dans le menu  NAV.
-![](https://github.com/Francklin2/RTKanne/blob/main/Images/Nav.JPG)     
+Le mode de navigation est l'algorythme correspondant au type de véhicule et sa plage de vitesse afin de mieux calculer sa position, par défaut il peut être sur avion ou voiture, pour notre usage nous allons choisir dans le menu NAV, le paramètre Dynamic model et le passer en mode piéton(pedestrian), cliquer sur SEND pour valider
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/Nav.JPG)
+
+Pour finir nous allons ajouter les messages NMEA qui seront nécessaires pour certaines applications, comme la précision de la position, le nombre de satellites en vue et actifs. Il faut aller dans le menu MSG et rechercher NMEA GSV et NMEA GST
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/Nav.JPG) 
