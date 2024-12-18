@@ -20,5 +20,5 @@ Pour accéder au paramètres du récepteur il fausser par le menu View>Configura
 Pour valider les paramètres, il faut cliquer sur SEND en bas a gauche. 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/PRT.JPG) 
 
-Lorsque l'on valide des paramètres avec SEND, cette configuration n'est pas sauvegardée si l'on éteins le récepteur, pour enregistrer les nouveaux réglages dans la mémoire du récepteur il faut aller dans le manu CFG et cliquer a nouveau sur SEND pour que la configuration soit chargée même si le récepteur a été mis hors tension. A chaque page de paramètres vous devez cliquer sur SEND pour valider, vous pouvez en changer plusieurs a la suite mais pour les garder en mémoire il faudra les sauvegarder avec le menu CFG avant de débrancher le récepteur
-![](https://github.com/Francklin2/RTKanne/blob/main/Images/CFG.JPG)    
+Lorsque l'on valide des paramètres avec SEND, cette configuration n'est pas sauvegardée si l'on éteins le récepteur, pour enregistrer les nouveaux réglages dans la mémoire du récepteur il faut aller dans le manu CFG, vérifier que Save configuration est bien sélectionné et cliquer a nouveau sur SEND pour que la configuration soit chargée même si le récepteur a été mis hors tension. A chaque page de paramètres vous devez cliquer sur SEND pour valider, vous pouvez en changer plusieurs a la suite mais pour les garder en mémoire il faudra les sauvegarder avec le menu CFG avant de débrancher le récepteur
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/Save.JPG)    
