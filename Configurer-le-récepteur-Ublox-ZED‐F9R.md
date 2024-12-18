@@ -2,4 +2,5 @@ Pour communiquer avec le module bluetooth et les applications IOS et Android, le
 
 Le ZED-F9R se connecte a l'ordinateur via un cable USB-C et doit créer automatiquement un port com, un fois dans U-center il faut utiliser le bouton de connexion en bas a gauche et choisir le port com du ZED-F9R, a droite du bouton de connexion se trouve le bouton pour choisir la vitesse du port, par défaut la vitesse peut être de 38400 bauds ou 57600 bauds au lieu de 115200 bauds, il faut essayer différentes vitesses jusqu'a ce que la communication soit établie et que l'on voie des satellites s'afficher a droite de l'interface.
 
-Boutons de connexion et vitesse de port (en bas)
+Boutons de connexion et vitesse de port (en bas, cliquer sur les petites flèches pour afficher le choix des ports com et vitesses)
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/Connect.JPG)
