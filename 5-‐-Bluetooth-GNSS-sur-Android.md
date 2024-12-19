@@ -1,4 +1,7 @@
 Sur Android vous pouvez utiliser l'application Bluetooth GNSS pour faire du mocktail location, c'est a dire que les données de position d'Android seront remplacées par celles du récepteur bluetooth et seront utilisées par le système et toutes les applications. La seule contrainte est qu'il faut passer Android en mode développeur.
+
+Pour passer Android en mode développeur, allez dans les paramètres puis dans A propos du téléphone, il faut ensuite cliquer 7 fois sur le numéro de build (ou numéro de version), un message vous dira que vous êtes en mode développeur. Vous trouverez le menu développeur en bas des paramètres. Vous pouvez trouver plus de détails sur le passage en mode développeur selon les marques de téléphone ou versions d'Android sur [developer.android.com](https://developer.android.com/studio/debug/dev-options?hl=fr)
+
 Pour installer BluetoothGNSS vous pouvez passer par le Play store [Bluetooth GNSS](https://play.google.com/store/apps/details?id=com.clearevo.bluetooth_gnss&hl=fr)
 Une fois l'appli installée, au premier démarrage elle vous demandera de passer en mode développeur pour activer le mocktail location.
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/MockLocation.jpg)
