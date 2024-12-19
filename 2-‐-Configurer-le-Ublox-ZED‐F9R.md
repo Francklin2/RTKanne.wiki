@@ -31,3 +31,8 @@ Le mode de navigation est l'algorythme correspondant au type de véhicule et sa 
 
 Pour finir nous allons ajouter les messages NMEA qui seront nécessaires pour certaines applications, comme la précision de la position, le nombre de satellites en vue et actifs. Il faut aller dans le menu MSG et rechercher NMEA GxGSV et NMEA GxGST, une fois sur ces paramètres il faudra cocher les cases des ports UART1 et UART2 (on peut cocher tous les ports), il faut cliquer sur SEND avant de passer de NMEA GxGST a NMEA GxGSV
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/MSG.JPG) 
+
+Schéma des connecteurs du ZED-F9R pour le câblage
+
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/schema-ZED-F9R.JPG)
+
