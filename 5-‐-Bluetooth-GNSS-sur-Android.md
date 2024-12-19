@@ -5,4 +5,7 @@ Pour passer Android en mode développeur, allez dans les paramètres puis dans A
 Pour installer BluetoothGNSS vous pouvez passer par le Play store [Bluetooth GNSS](https://play.google.com/store/apps/details?id=com.clearevo.bluetooth_gnss&hl=fr)
 Une fois l'appli installée, au premier démarrage elle vous demandera d'aller dans le menu développeur pour sélectionner l'application de location fictive et choisir Bluetooth GNSS, c'est en bas de page. On peut aussi activer l'option pour le forçage de toutes les mesures du GNSS
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/MockLocation.jpg)
+
+ensuite retourner dans Bluetooth GNSS, allez dans les paramètres (le pignon en haut a droite) vous pouvez alors scanner les périphériques bluetooth et choisir BT+BLE Bridge Axxx
+
  
