@@ -3,6 +3,6 @@ Sur Android vous pouvez utiliser l'application Bluetooth GNSS pour faire du mock
 Pour passer Android en mode développeur, allez dans les paramètres puis dans A propos du téléphone, il faut ensuite cliquer 7 fois sur le numéro de build (ou numéro de version), un message vous dira que vous êtes en mode développeur. Vous trouverez le menu développeur en bas des paramètres. Vous pouvez trouver plus de détails sur le passage en mode développeur selon les marques de téléphone ou versions d'Android sur [developer.android.com](https://developer.android.com/studio/debug/dev-options?hl=fr)
 
 Pour installer BluetoothGNSS vous pouvez passer par le Play store [Bluetooth GNSS](https://play.google.com/store/apps/details?id=com.clearevo.bluetooth_gnss&hl=fr)
-Une fois l'appli installée, au premier démarrage elle vous demandera de passer en mode développeur pour activer le mocktail location.
+Une fois l'appli installée, au premier démarrage elle vous demandera d'aller dans le menu développeur pour sélectionner l'application de location fictive et choisir Bluetooth GNSS, c'est en bas de page. On peut aussi activer l'option pour le forçage de toutes les mesures du GNSS
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/MockLocation.jpg)
  
