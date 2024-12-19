@@ -14,4 +14,5 @@ Ensuite cliquer sur List streams from above server pour chaser la liste des moun
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/BluetoothGNSSNtrip.jpg)
 
 L'application est maintenant configurée, sauvegardez et retournez a l'écran d'accueil, allumez le récepteur et cliquez sur le bouton de connexion en bas a droite, si tout est Ok dans la check-list, vous allez voir une position et l'état du récepteur, attendez d'avoir le fix RTK, laissez l'application ouverte en fond de tache et toutes les applications utiliseront la position de bluetooth GNSS, par exemple vous pouvez utiliser l'application Visualiseur GNSS pour afficher la position sur une carte et faire des enregistrements de tracés GPX 
+
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/RTKstat.jpg)   
