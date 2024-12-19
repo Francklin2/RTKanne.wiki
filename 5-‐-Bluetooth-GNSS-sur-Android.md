@@ -9,4 +9,5 @@ Une fois l'appli installée, au premier démarrage elle vous demandera d'aller d
 Ensuite retourner dans Bluetooth GNSS, allez dans les paramètres (le pignon en haut a droite) vous pouvez alors scanner les périphériques bluetooth dans le menu Sélect Bluetooth Device et choisir BT+BLE Bridge Axxx
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/BluetoothGNSSBLE.jpg)
 
-Pour Finir vous devrez entrer les paramètres Ntrip du serveur Centipede, il y a aussi des coordonnées de position de référence a entrer pour que les mountpoint soient classés par la position la plus proche de cette position si l'option   
+Pour Finir vous devrez entrer les paramètres Ntrip du serveur Centipede, il y a aussi des coordonnées de position de référence a entrer pour que les mountpoint soient classés par la position la plus proche de cette position si l'option Ref Lat Long soering est activée
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/BluetoothGNSSNtrip.jpg)  
