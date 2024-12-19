@@ -5,7 +5,7 @@ Le projet RTKanne est développé pour permettre aux applications de navigation 
 Ce Wiki vous permettra de configurer le récepteur ZED-F9R pour qu'il communique correctement avec le module bluetooth et les application Android et IOS et aussi a configurer l'application Blutooth GNSS sur Android et les applications IOS avec les paramètres du serveur de corrections Ntrip de centipede.fr (vous pouvez aussi utiliser d'autres serveurs)     
 
 
-Comparaison de tracé GPX sur le même trajet en milieu urbain entre un récepteur GNSS de smartphone Galaxy S20 L1/L5 et le récepteur RTKanne en bluetooth sur le même smrtphone 
+Comparaison de tracé GPX sur le même trajet en milieu urbain entre un récepteur GNSS de smartphone Galaxy S20 L1/L5 et le récepteur RTKanne en bluetooth sur le même smrtphone (rue étroite entre 2 immeubles de 6 étages) 
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/Comparatif.jpg)
 
