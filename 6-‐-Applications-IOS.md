@@ -40,12 +40,13 @@ La configuration du serveur Ntrip Centipede est paramètrée par défaut mais vo
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/IMG_MountpointSel.jpeg)
 
-Vous pouvez ensuite cliquer sur Connect en bas, vous devriez voir le bouton se renommer Disconnect et un message dans la fenêtre inférieure "Succesfully connecter to Ntrip server".
+Vous pouvez ensuite cliquer sur Connect Moutpoint en bas, vous devriez voir le bouton se renommer en Disconnect Mountpoint et un message dans la fenêtre inférieure "Succesfully connecter to Ntrip server".
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/IMG_Connected.jpeg)
 
+Vous pouvez utiliser le bouton Save paramèters pour enregistrer la configuration du module bluetooth et le mountpoint choisi, a la prochaine utilisation vous aurez juste a cliquer sur Connect Bluetooth et Connect Montpoint. Vous pouvez ensuite cliquer sur l'onglet Position pour afficher la position du récepteur de l'iPhone, celle du récepteur RTK bluetooth avec le nombre de satellites en vue et reçu, la précision de la position, le fix, le dernier message d'erreur et l'état de la connexion au serveur Ntrip.
 
-
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/IMG_RTKfix.jpeg)
 
 
 
