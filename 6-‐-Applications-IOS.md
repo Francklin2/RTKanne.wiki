@@ -31,6 +31,7 @@ Le code sur ce Github est un client Ntrip qui permet de tester le récepteur RTK
 - Connectez L'Iphone au Mac par câble et dans Xcode menu Product>Destination choisissez votre iPhone
 - Faites Product>Run ou cliquez sur l'icône Play pour compiler et lancer l'application
 - Après avoir fermé l'application dans Xcode, elle restera disponible sur l'iPhone
+
 Dans l'application vous avez en bas 2 onglets de menu: Position et Settings, allez dans Setting, pour choisir et connecter le récepteur GNSS, cliquez sur Scan not devices et sélectionnez BT+BLE Bridge Axxx, vous devriez voir Connectez to BT+BLE Bridge Axxx. 
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/IMG_Bluetooth.jpeg)
@@ -38,6 +39,12 @@ Dans l'application vous avez en bas 2 onglets de menu: Position et Settings, all
 La configuration du serveur Ntrip Centipede est paramètrée par défaut mais vous pouvez utiliser un autre serveur si besoin. pour charger et choisir un Moutpoint, cliquez sur Refresh Mountpoint, cliquez sur le mountpoint pour faire apparaitre la liste et sélectionnez le plus proche (ils sont classés par distance affichée a droite du mountpoint).
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/IMG_MountpointSel.jpeg)
+
+Vous pouvez ensuite cliquer sur Connect en bas, vous devriez voir le bouton se renommer Disconnect et un message dans la fenêtre inférieure "Succesfully connecter to Ntrip server".
+
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/IMG_Connected.jpeg)
+
+
 
 
 
