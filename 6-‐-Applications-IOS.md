@@ -13,6 +13,7 @@ Pour choisir et connecter le récepteur GNSS, allez dans le menu Bluetooth GNSS,
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/IMG_SWbluetooth.jpeg)  
 
 Dans le menu choisissez ensuite NTRIP Client, entrez les paramètres du serveur centipede, a droite de Mountpont cliquez sur GET et selectionnez un Mountpoint proche de chez vous (ils sont classés par ordre alphabétique et non par proximité). vous pourrez ensuite cliquer sur Connect en bas a droite, vous devriez voir apparaitre les informations sur le mountpoint en bas a gauche, vous pourrez ensuite fermer cette page.
+
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/IMG_SWntrip.jpeg)
 
 Dans le menu allez sur GNSS Status pour voir si le récepteur est bien connecté en RTK et les données de positions, vous pouvez aussi voir votre position sur la carte une fois sorti du menu et utiliser cette application SIG (Système d'Information Géographique) pour faire des relevés de position ou des traces.
