@@ -24,7 +24,7 @@ Dans le menu allez sur GNSS Status pour voir si le récepteur est bien connecté
 
 ### Client NTRIP
 
-Le code sur ce Github est un client Ntrip qui permet de tester le récepteur RTKanne ou d'autres récepteurs GNSS RTK bluetooth, il permet d'afficher la position, sa précision et l'état de la connection a un serveur Ntrip. Il n'est pas disponible sur l'AppStore et pour l'installer sur un iPhone ou iPad, vous devrez le compiler avec Xcode et passer l'iPhone en mode développeur.
+Le code Swift sur ce Github est un client Ntrip qui permet de tester le récepteur RTKanne ou d'autres récepteurs GNSS RTK bluetooth, on peut aussi utiliser ce code pour ajouter le positionnement RTK à une autre application Swift. Client Ntrip permet d'afficher la position, sa précision et l'état de la connection a un serveur Ntrip. Il n'est pas disponible sur l'AppStore et pour l'installer sur un iPhone ou iPad, vous devrez le compiler avec Xcode et passer l'iPhone en mode développeur.
 - Installez Xcode sur un Mac et ouvrez un compte développeur
 - Téléchargez le code du Github sur votre Mac fou chargez le directement du Github via Xcode
 - Sur l'iPhone activez le mode développeur et dans Réglages>Géneral>VPN et gestion de l'appareil allez dans APP de développement et accepter NTRIPClient et votre compte de développeur
