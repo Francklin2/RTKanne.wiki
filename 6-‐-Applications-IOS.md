@@ -21,3 +21,24 @@ Dans le menu allez sur GNSS Status pour voir si le récepteur est bien connecté
 
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/IMG_SWstatus.jpeg)  
+
+### Client NTRIP
+
+Le code sur ce Github est un client Ntrip qui permet de tester le récepteur RTKanne ou d'autres récepteurs GNSS RTK bluetooth, il permet d'afficher la position, sa précision et l'état de la connection a un serveur Ntrip. Il n'est pas disponible sur l'AppStore et pour l'installer sur un iPhone ou iPad, vous devrez le compiler avec Xcode et passer l'iPhone en mode développeur.
+- Installez Xcode sur un Mac et ouvrez un compte développeur
+- Téléchargez le code du Github sur votre Mac fou chargez le directement du Github via Xcode
+- Sur l'iPhone activez le mode développeur et dans Réglages>Géneral>VPN et gestion de l'appareil allez dans APP de développement et accepter NTRIPClient et votre compte de développeur
+- Connectez L'Iphone au Mac par câble et dans Xcode menu Product>Destination choisissez votre iPhone
+- Faites Product>Run ou cliquez sur l'icône Play pour compiler et lancer l'application
+- Après avoir fermé l'application dans Xcode, elle restera disponible sur l'iPhone
+Dans l'application vous avez en bas 2 onglets de menu: Position et Settings, allez dans Setting, pour choisir et connecter le récepteur GNSS, cliquez sur Scan not devices et sélectionnez BT+BLE Bridge Axxx, vous devriez voir Connectez to BT+BLE Bridge Axxx. 
+
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/IMG_Bluetooth.jpeg)
+
+La configuration du serveur Ntrip Centipede est paramètrée par défaut mais vous pouvez utiliser un autre serveur si besoin. pour charger et choisir un Moutpoint, cliquez sur Refresh Mountpoint, cliquez sur le mountpoint pour faire apparaitre la liste et sélectionnez le plus proche (ils sont classés par distance affichée a droite du mountpoint).
+
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/IMG_MountpointSel.jpeg)
+
+
+
+
