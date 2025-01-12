@@ -41,6 +41,8 @@ Schéma des connecteurs du ZED-F9R pour le câblage
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/schema-ZED-F9R.JPG)
 
 
+### How to configure the  Ublox ZED‐F9R
+
 To communicate with the Bluetooth module and iOS and Android applications, the [Ublox ZED-F9R](https://gnss.store/zed-f9r-dead-reckoning-gnss-modules/274-elt0417.html) receiver must be configured using the [Ublox U-Center](https://www.u-blox.com/en/product/u-center) software (not U-Center V2). It's simpler to configure it before soldering the cables and mounting it in the case.
 
 The ZED-F9R connects to the computer via a USB-C cable and should automatically create a COM port. Once in U-center, use the connection button at the bottom left and choose the ZED-F9R's COM port. To the right of the connection button is the button to choose the port speed. By default, the speed may be 38400 baud or 57600 baud instead of 115200 baud. Try different speeds until communication is established and satellites are displayed on the right side of the interface.
