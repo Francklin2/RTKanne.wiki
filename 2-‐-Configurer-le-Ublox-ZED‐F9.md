@@ -1,7 +1,7 @@
 (English version is below)
 Pour communiquer avec le module bluetooth et les applications IOS et Android, le récepteur [Ublox ZED-F9R](https://gnss.store/zed-f9r-dead-reckoning-gnss-modules/274-elt0417.html) doit être configuré a l'aide du logiciel [Ublox U-Center](https://www.u-blox.com/en/product/u-center) (pas le U-Center V2), il est plus simple de le configurer avant de souder les câbles et le monter dans le boitier.
 
-Le ZED-F9R se connecte a l'ordinateur via un cable USB-C et doit créer automatiquement un port com, un fois dans U-center il faut utiliser le bouton de connexion en bas a gauche et choisir le port com du ZED-F9R, a droite du bouton de connexion se trouve le bouton pour choisir la vitesse du port, par défaut la vitesse peut être de 38400 bauds ou 57600 bauds au lieu de 115200 bauds, il faut essayer différentes vitesses jusqu'a ce que la communication soit établie et que l'on voie des satellites s'afficher a droite de l'interface.
+Le ZED-F9 se connecte a l'ordinateur via un cable USB-C et doit créer automatiquement un port com, un fois dans U-center il faut utiliser le bouton de connexion en bas a gauche et choisir le port com du ZED-F9R, a droite du bouton de connexion se trouve le bouton pour choisir la vitesse du port, par défaut la vitesse peut être de 38400 bauds ou 57600 bauds au lieu de 115200 bauds, il faut essayer différentes vitesses jusqu'a ce que la communication soit établie et que l'on voie des satellites s'afficher a droite de l'interface.
 
 Boutons de connexion et vitesse de port (en bas, cliquer sur les petites flèches pour afficher le choix des ports com et vitesses)
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/Connect.JPG)
@@ -11,13 +11,13 @@ Une fois la connexion établie vous devez voir des satellites apparaitre a droit
 
 ### Configuration avec un fichier
 
-Vous pouvez utiliser un fichier pour configurer automatiquement le ZED-F9R en allant sur Tools>Configure receiver, il faut selectionner le fichier de configuration et ensuite cliquer sur Transférassiez file>>GNSS.
+Vous pouvez utiliser un fichier pour configurer automatiquement le ZED-F9 en allant sur Tools>Configure receiver, il faut selectionner le fichier de configuration et ensuite cliquer sur Transférassiez file>>GNSS.
 Attention, les fichiers de configuration correspondent a un firmware et peuvent être incompatible entre versions, il est souvent préférable de modifier manuellement la configuration du ZED-F9R (voir plus loin)
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/Connected.JPG)
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/Connected.JPG)
 
-### Configuration manuelle du ZED-F9R
+### Configuration manuelle du ZED-F9
 
 Pour accéder au paramètres du récepteur il fausser par le menu View>Configuration après avoir connecté le récepteur au bon port com et a la bonne vitesse, en premier nous allons dans le menu PRT changer la vitesse du port com baudrate a 115200 bauds et vérifier que les données échangées sur le port UART 1 sont sur Protocom out: 0+1 UBX+NMEA et Protocol in: 0+1+5 UBX+NMEA+RTCM3
 Pour valider les paramètres, il faut cliquer sur SEND en bas a gauche. 
@@ -37,12 +37,12 @@ Pour finir nous allons ajouter les messages NMEA qui seront nécessaires pour ce
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/Nav.JPG)
 
-Schéma des connecteurs du ZED-F9R pour le câblage
+Schéma des connecteurs du ZED-F9 pour le câblage
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/schema-ZED-F9R.JPG)
 
 
-### How to configure the  Ublox ZED‐F9R
+### How to configure the  Ublox ZED‐F9
 
 To communicate with the Bluetooth module and iOS and Android applications, the [Ublox ZED-F9R](https://gnss.store/zed-f9r-dead-reckoning-gnss-modules/274-elt0417.html) receiver must be configured using the [Ublox U-Center](https://www.u-blox.com/en/product/u-center) software (not U-Center V2). It's simpler to configure it before soldering the cables and mounting it in the case.
 
@@ -67,7 +67,7 @@ Note that configuration files correspond to a specific firmware and may be incom
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/Connected.JPG)
 
 
-### Manual configuration of the ZED-F9R
+### Manual configuration of the ZED-F9
 
 To access the receiver settings, go to the View>Configuration menu after connecting the receiver to the correct COM port at the correct speed. First, in the PRT menu, change the COM port baudrate to 115200 baud and verify that the data exchanged on UART 1 port is set to Protocol out: 0+1 UBX+NMEA and Protocol in: 0+1+5 UBX+NMEA+RTCM3.
 To validate the parameters, click on SEND at the bottom left.
@@ -95,7 +95,7 @@ Finally, we'll add the NMEA messages that will be necessary for certain applicat
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/Nav.JPG)
 
 
-ZED-F9R connector diagram for wiring
+ZED-F9 connector diagram for wiring
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/schema-ZED-F9R.JPG)
 
