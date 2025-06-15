@@ -3,6 +3,10 @@
 L'application de guidage pour aveugles et malvoyants Sonarvision utilise actuellement le VPS (Visual Positionning System) pour une localisation précise au mètre près associé  un parcours de guidage précis réalisé à la demande par leur équipe. Afin de compléter le guidage VPS qui implique de garder la caméra de l'iPhone apparente, le positionnement GNSS RTK a été ajouté à leur application depuis  mi 2025 et elle est compatible avec le récepteur RTKanne. Pour leurs tests ils ont utilisé le GNSS ZED-F9R de chez Ardusimple avec le module Bluetooth BT+BLE Bridge plus simple a assembler mais qui nécessite une alimentation externe a l'aide d'un powerbank pour l'instant. Sonarviion a ajouté aussi une option permettant d'enregistrer un trajet avec le RTK pour créer un parcours facilement surtout dans les zones mal cartographiées (chemins, villages,etc)   
 Vous pouvez télécharger l'application Sonarvision via l'AppStore IOS ou sur leur site [sonarvision.fr](https://www.sonarvision.fr) ou vous pourrez trouver plus d'information et des vidéos de démo.
 
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/SonarvisionMenu.jpeg) ![](https://github.com/Francklin2/RTKanne/blob/main/Images/SonarvisionNav.jpeg) ![](https://github.com/Francklin2/RTKanne/blob/main/Images/SonarvisionParam.jpeg) ![](https://github.com/Francklin2/RTKanne/blob/main/Images/Sonarvisiononnect.jpeg)
+
+
+
 ### SWmaps
 
 L'application SWmaps n'est pas une application de guidage, c'est une application de cartographie RTK gratuite et compatible avec RTKanne et Ardusimple, elle permettra de tester si votre récepteur est opérationnel. vous pouvez la télécharger sur l'AppStore ou sur leur site [aviyaantech.com/swmaps/](https://aviyaantech.com/swmaps/)
