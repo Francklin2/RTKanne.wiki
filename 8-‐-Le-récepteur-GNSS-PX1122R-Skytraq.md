@@ -7,5 +7,5 @@ A noter que les frais de port sont extrêmement élevés 65$ + 28€ de taxes, i
 Le récepteur NS-HP-GN2 PX112R de chez Navspark https://navspark.mybigcommerce.com/ns-hp-gn2-px1122r-l1-l2-rtk-breakout-board/ ne coute que 50$, elle est aussi très simplifiée dans sa conception et ne propose pas de port USB pour se configuration ni de pile pour une sauvegarde des éphémérides qui accélère le démarrage a froid. Malgré ces points faibles, ce récepteur reste une bonne base pour un GNSS RTK low cost, associé a un module bluetooth Adafruit Bluefruit ou Seeeduino ESP32C3 on obtient un récepteur RTK Bluetooth performant pour un prix d'environ 150 a 200€.
 Vous pouvez trouver le manuel d'utilisateur et de configuration ici https://navspark.mybigcommerce.com/content/NS-HP-GN2-User-Guide.pdf 
 
-
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/PX1122R-pinout.jpeg)
  
