@@ -1,7 +1,7 @@
 ### Module Seeed Studio XIAO ESP32C3
 
-La carte Seeed Studio XIAO ESP32C3 est pe couteuse (7€) et une fois programmée peut servir a la fois de module bluetooth BLE et de régulateur 3,3 volts. Comme elle est est en BLE elle est compatible avec les applications IOS et certaines sur Android mais malheureusement pas avec Bluetooth GNSS sur Android mais elle se connecte correctement sur les application IOS Sonarvision et SWmaps.
-Elle possède aussi une option de charge de batterie mais vu son faible courant de charge (200mA), je préfère utiliser un BMS externe et un interrupteur classique pour une charge plus rapide en 2 heures.
+La carte Seeed Studio XIAO ESP32C3 est peu couteuse (environ 5$) et une fois programmée peut servir a la fois de module bluetooth BLE et de régulateur 3,3 volts. Comme elle est est en BLE elle est compatible avec les applications IOS et certaines sur Android mais malheureusement pas avec Bluetooth GNSS sur Android mais elle se connecte correctement sur les application IOS Sonarvision et SWmaps.
+Elle possède aussi une option de charge de batterie mais vu son faible courant de charge (200mA), je préfère utiliser un BMS externe et un interrupteur classique pour une charge plus rapide en 2 heures à 1 ampère d'une batterie 1800 mAh.
 Pour programmer l'ESP32C3 vous devrez installer un logiciel Arduino IDE, charger les librairies Seeed Studio pour l'ESP32C3 et bien la selectionnerdans les cartes, la page [Getting started with ESP32](https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/) explique bien ces étapes.
 Il faut ensuite ouvrir le programme du dossier XIAO-ESP32C3-BLE de mon GitHub dans l'arduino IDE et le compiler/télécharger sur l'ESP32C3, on peut tester si il est bien détecté par un iPhone dans Sonarvision/SWmaps ou SWmaps sur Android avant de procéder au câblage sur le PX1122R et la batterie et son BMS
 
