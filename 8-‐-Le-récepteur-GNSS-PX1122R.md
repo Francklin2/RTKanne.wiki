@@ -27,6 +27,6 @@ Une fois la configuration terminée vous pouvez débrancher l'adaptateur USB UAR
 
 Pour utiliser le PX1122R en RTK il faut envoyer les corrections RTCM sur l'autre port RXD2 de l'autre coté de la carte, nous ajouterons aussi une pile rechargeable sur le pin V_BCKP pour la sauvegarde mémoire avec une diode pour qu'elle se recharge quand le boitier est allumé et qu'elle ne l'alimente pas quand il est éteints 
 
-![](https://github.com/Francklin2/RTKanne/blob/main/Images/PX1122R-wiring.jpg)
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/PX1122R-Wiring.jpg)
  
  
