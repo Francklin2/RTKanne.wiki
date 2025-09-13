@@ -1,7 +1,7 @@
 (English version is below)
-Pour communiquer avec le module bluetooth et les applications IOS et Android, le récepteur [Ublox ZED-F9R](https://gnss.store/zed-f9r-dead-reckoning-gnss-modules/274-elt0417.html) doit être configuré a l'aide du logiciel [Ublox U-Center](https://www.u-blox.com/en/product/u-center) (pas le U-Center V2), il est plus simple de le configurer avant de souder les câbles et le monter dans le boitier.
+Pour communiquer avec le module bluetooth et les applications IOS et Android, le récepteur [Ublox ZED-F9R](https://gnss.store/zed-f9r-dead-reckoning-gnss-modules/274-elt0417.html) doit être configuré a l'aide du logiciel [Ublox U-Center](https://www.u-blox.com/en/product/u-center) pour le ZED-F9P et U-Center 2 pour le ZED-X20P, les menus de configurations sont similaires entre les 2 versions de U-center il est plus simple de le configurer avant de souder les câbles et le monter dans le boitier.
 
-Le ZED-F9 se connecte a l'ordinateur via un cable USB-C et doit créer automatiquement un port com, un fois dans U-center il faut utiliser le bouton de connexion en bas a gauche et choisir le port com du ZED-F9R, a droite du bouton de connexion se trouve le bouton pour choisir la vitesse du port, par défaut la vitesse peut être de 38400 bauds ou 57600 bauds au lieu de 115200 bauds, il faut essayer différentes vitesses jusqu'a ce que la communication soit établie et que l'on voie des satellites s'afficher a droite de l'interface.
+Le ZED-F9 se connecte a l'ordinateur via un cable USB-C et doit créer automatiquement un port com, un fois dans U-center il faut utiliser le bouton de connexion en haut a gauche et choisir le port com du ZED-F9P/X20P, a droite du bouton de connexion se trouve le bouton pour choisir la vitesse du port, par défaut la vitesse peut être de 38400 bauds ou 57600 bauds au lieu de 115200 bauds, il faut essayer différentes vitesses jusqu'a ce que la communication soit établie et que l'on voie des satellites s'afficher a droite de l'interface.
 
 Boutons de connexion et vitesse de port (en bas, cliquer sur les petites flèches pour afficher le choix des ports com et vitesses)
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/Connect.JPG)
@@ -19,9 +19,8 @@ Attention, les fichiers de configuration correspondent a un firmware et peuvent 
 
 ### Configuration manuelle du ZED-F9
 
-Pour accéder au paramètres du récepteur il fausser par le menu View>Configuration après avoir connecté le récepteur au bon port com et a la bonne vitesse, en premier nous allons dans le menu PRT changer la vitesse du port com baudrate a 115200 bauds et vérifier que les données échangées sur le port UART 1 sont sur Protocom out: 0+1 UBX+NMEA et Protocol in: 0+1+5 UBX+NMEA+RTCM3
-Pour valider les paramètres, il faut cliquer sur SEND en bas a gauche. 
-![](https://github.com/Francklin2/RTKanne/blob/main/Images/PRT.JPG) 
+Pour accéder au paramètres du récepteur il faut passer par le menu View>Génération 9 configuration (pas configuration au dessus) après avoir connecté le récepteur au bon port com et a la bonne vitesse, en premier nous allons dans GNSS configuration et vérifier que toutes les constellations, le SBAS et toutes les fréquences sont activées. Pour enregistrer une modification cocher les cases RAM BBR FLASH et ensuite cliquer sur SEND CONFIGURATION. 
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/Gen9-Sat.JPG) 
 
 Lorsque l'on valide des paramètres avec SEND, cette configuration n'est pas sauvegardée si l'on éteins le récepteur, pour enregistrer les nouveaux réglages dans la mémoire du récepteur il faut aller dans le manu CFG, vérifier que Save current configuration est bien sélectionné et cliquer a nouveau sur SEND pour que la configuration soit chargée même si le récepteur a été mis hors tension. A chaque page de paramètres vous devez cliquer sur SEND pour valider, vous pouvez en changer plusieurs a la suite mais pour les garder en mémoire il faudra les sauvegarder avec le menu CFG avant de débrancher le récepteur
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/Save.JPG)
