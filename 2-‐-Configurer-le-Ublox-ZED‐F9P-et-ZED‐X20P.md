@@ -1,7 +1,7 @@
 (English version is below)
 Pour communiquer avec le module bluetooth et les applications IOS et Android, le récepteur [Ublox ZED-F9R](https://gnss.store/zed-f9r-dead-reckoning-gnss-modules/274-elt0417.html) doit être configuré a l'aide du logiciel [Ublox U-Center](https://www.u-blox.com/en/product/u-center) pour le ZED-F9P et U-Center 2 pour le ZED-X20P, les menus de configurations sont similaires entre les 2 versions de U-center il est plus simple de le configurer avant de souder les câbles et le monter dans le boitier.
 
-Le ZED-F9 se connecte a l'ordinateur via un cable USB-C et doit créer automatiquement un port com, un fois dans U-center il faut utiliser le bouton de connexion en haut a gauche et choisir le port com du ZED-F9P/X20P, a droite du bouton de connexion se trouve le bouton pour choisir la vitesse du port, par défaut la vitesse peut être de 38400 bauds ou 57600 bauds au lieu de 115200 bauds, il faut essayer différentes vitesses jusqu'a ce que la communication soit établie et que l'on voie des satellites s'afficher a droite de l'interface.
+Le ZED-F9P se connecte a l'ordinateur via un cable USB-C et doit créer automatiquement un port com, un fois dans U-center il faut utiliser le bouton de connexion en haut a gauche et choisir le port com du ZED-F9P/X20P, a droite du bouton de connexion se trouve le bouton pour choisir la vitesse du port, par défaut la vitesse peut être de 38400 bauds ou 57600 bauds au lieu de 115200 bauds, il faut essayer différentes vitesses jusqu'a ce que la communication soit établie et que l'on voie des satellites s'afficher a droite de l'interface. Sur le X20P il faut ajouter et paramétrer le port de communication en haut a gauche de 'interface, cliquer ensuite sur le pignon pour faire apparaitre la fenêtre de paramètres.
 
 Boutons de connexion et vitesse de port (en bas, cliquer sur les petites flèches pour afficher le choix des ports com et vitesses)
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/Connect.JPG)
@@ -31,6 +31,8 @@ Le mode de navigation est l'algorythme correspondant au type de véhicule et sa 
 Nous devons ajouter les messages NMEA qui seront nécessaires pour certaines applications, comme la précision de la position, le nombre de satellites en vue et actifs. Il faut aller dans le menu CFG-MSGOUT et rechercher CFG-NMEA GGA, GSA, GSV, GST, RMC, VTG une fois sur ces paramètres il faudra mettre à 1 la sorties le port UART1
 
 Pour finir allons dans le menu CFG-UART changer la vitesse du port com en réglant le baudrate a 115200 bauds et vérifier que les données échangées sur le port UART 1 dans CFG-UART1IN et CFG-UARTOUT sont sur 1 pour UBX et NMEA en UART1OUT et RTCM3 pour UART1IN
+
+Toujours cliquer sur Set in RAM, Set in BBR, Set in FLASH après chaque réglage et Send config change a la fin. (on peut cumuler plusieurs taches avant d'envoyer Send)
 
 Schéma des connecteurs du ZED-F9P et ZED-X20P pour le câblage
 
