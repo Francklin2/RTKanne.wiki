@@ -13,9 +13,6 @@ Une fois la connexion établie vous devez voir des satellites apparaitre a droit
 
 Vous pouvez utiliser un fichier pour configurer automatiquement le ZED-F9 en allant sur Tools>Configure receiver, il faut selectionner le fichier de configuration et ensuite cliquer sur Transférassiez file>>GNSS.
 Attention, les fichiers de configuration correspondent a un firmware et peuvent être incompatible entre versions, il est souvent préférable de modifier manuellement la configuration du ZED-F9R (voir plus loin)
-![](https://github.com/Francklin2/RTKanne/blob/main/Images/Connected.JPG)
-
-![](https://github.com/Francklin2/RTKanne/blob/main/Images/Connected.JPG)
 
 ### Configuration manuelle du ZED-F9
 
@@ -31,17 +28,16 @@ Cliquer ensuite sur le bouton Send config change pour envoyer les changements, v
 Le mode de navigation est l'algorythme correspondant au type de véhicule et sa plage de vitesse afin de mieux calculer sa position, par défaut il peut être sur auto ou voiture, pour notre usage nous allons choisir dans le menu CFG-NAV-SPG, le paramètre CFG-NAV-DYNMODEL et le passer en mode 3-pedestrian(piéton).
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/Gen9-Nav-SPG.JPG)
 
-Pour finir nous allons ajouter les messages NMEA qui seront nécessaires pour certaines applications, comme la précision de la position, le nombre de satellites en vue et actifs. Il faut aller dans le menu MSG et rechercher NMEA GxGSV et NMEA GxGST, une fois sur ces paramètres il faudra cocher les cases des ports UART1 et UART2 (on peut cocher tous les ports), il faut cliquer sur SEND avant de passer de NMEA GxGST a NMEA GxGSV
-![](https://github.com/Francklin2/RTKanne/blob/main/Images/Nav.JPG)
+Nous devons ajouter les messages NMEA qui seront nécessaires pour certaines applications, comme la précision de la position, le nombre de satellites en vue et actifs. Il faut aller dans le menu CFG-MSGOUT et rechercher CFG-NMEA GGA, GSA, GSV, GST, RMC, VTG une fois sur ces paramètres il faudra mettre à 1 la sorties le port UART1
 
-![](https://github.com/Francklin2/RTKanne/blob/main/Images/Nav.JPG)
+Pour finir allons dans le menu CFG-UART changer la vitesse du port com en réglant le baudrate a 115200 bauds et vérifier que les données échangées sur le port UART 1 dans CFG-UART1IN et CFG-UARTOUT sont sur 1 pour UBX et NMEA en UART1OUT et RTCM3 pour UART1IN
 
-Schéma des connecteurs du ZED-F9 pour le câblage
+Schéma des connecteurs du ZED-F9P et ZED-X20P pour le câblage
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/schema-ZED-F9R.JPG)
 
 
-### How to configure the  Ublox ZED‐F9
+### How to configure the  Ublox ZED‐F9P et ZED-X20P
 
 To communicate with the Bluetooth module and iOS and Android applications, the [Ublox ZED-F9R](https://gnss.store/zed-f9r-dead-reckoning-gnss-modules/274-elt0417.html) receiver must be configured using the [Ublox U-Center](https://www.u-blox.com/en/product/u-center) software (not U-Center V2). It's simpler to configure it before soldering the cables and mounting it in the case.
 
