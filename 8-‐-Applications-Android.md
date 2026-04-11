@@ -1,4 +1,7 @@
-Sur Android vous pouvez utiliser l'application Bluetooth GNSS pour faire du mocktail location, c'est a dire que les données de position d'Android seront remplacées par celles du récepteur bluetooth et seront utilisées par le système et toutes les applications. La seule contrainte est qu'il faut passer Android en mode développeur.
+# Bluetooth GNSS
+
+Sur Android vous pouvez utiliser l'application Bluetooth GNSS pour faire du mock location,c'est a dire que les données de position d'Android seront remplacées par celles du récepteur bluetooth et seront utilisées par le système et toutes les applications. La seule contrainte est qu'il faut passer Android en mode développeur.
+Cette application ne fonctionne pour l'instant qu'avec le module bluetooth Ardusimple le BLE de l'ESP32C3 est en coirs de développement.
 
 Pour passer Android en mode développeur, allez dans les paramètres puis dans A propos du téléphone, il faut ensuite cliquer 7 fois sur le numéro de build (ou numéro de version), un message vous dira que vous êtes en mode développeur. Vous trouverez le menu développeur en bas des paramètres. Vous pouvez trouver plus de détails sur le passage en mode développeur selon les marques de téléphone ou versions d'Android sur [developer.android.com](https://developer.android.com/studio/debug/dev-options?hl=fr)
 
@@ -46,4 +49,8 @@ Then click on List streams from above server to load the list of mount points (r
 The application is now configured, save and return to the home screen, turn on the receiver and click on the connection button at the bottom right. If everything is OK in the checklist, you will see a position and the receiver status. Wait for the RTK fix, leave the application open in the background, and all applications will use the position from Bluetooth GNSS. For example, you can use the GNSS Viewer application to display the position on a map and record GPX tracks.
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/RTKstat.jpg)
-   
+
+
+# SWmaps
+
+L'applicationn SWmaps est disponible sur Android et fonctionne avec les modules Bluetooth Ardusimple et ESP32C3 en BLE, ce n'est pas une application de guidage mais elle vous permettra de tester le bon fonctionnement et la précision du récepteur RTK   
