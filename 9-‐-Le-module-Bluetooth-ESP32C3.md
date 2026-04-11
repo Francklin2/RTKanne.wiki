@@ -9,4 +9,10 @@ Pour le câblage on branche TX du ESP32C3 sur RXD2 du PX1122R et RX de l'ESP32C3
 
 On peux aussi adapter ce module au ZED-F9P comme il est plus petit que celui de chez Ardusimple
 
-![](https://github.com/Francklin2/RTKanne/blob/main/Images/ESP32C3-pin_map.png) ![](https://github.com/Francklin2/RTKanne/blob/main/Images/ESP32C3-battery_connect.png)  
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/ESP32C3-pin_map.png) ![](https://github.com/Francklin2/RTKanne/blob/main/Images/ESP32C3-battery_connect.png) 
+
+Le schéma de câblage avec l'ESP32C3 est similaire à celui avec le module Ardusimple mis à part le placement des pins de l'ESP32C3
+
+
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/Schema_GNSS_ESP32C3.jpg)
+  
