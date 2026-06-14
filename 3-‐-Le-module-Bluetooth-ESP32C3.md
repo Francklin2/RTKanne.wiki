@@ -10,13 +10,23 @@ Pour programmer l'ESP32C3 vous devrez installer le logiciel Arduino IDE, vous de
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/add_board.png)
 
+Aller ensuite dans le menu Tools >> Board >> Boards Manager rechercher ESP32 et charger la dernière version de ESP32
 
-et bien la selectionner dans les cartes, la page [Getting started with ESP32](https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/) explique bien ces étapes.
-Il faut ensuite ouvrir le programme du dossier XIAO-ESP32C3-BLE de mon GitHub dans l'arduino IDE et le compiler/télécharger sur l'ESP32C3, on peut tester si il est bien détecté par un iPhone dans Sonarvision/SWmaps ou SWmaps sur Android avant de procéder au câblage sur le PX1122R et la batterie et son BMS
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/add_esp32c3.png)
 
-Pour le câblage on branche TX du ESP32C3 sur RXD2 du PX1122R et RX de l'ESP32C3 sur TXD du PX1122R, pour l'alimentation on peut utiliser les sorties GND et 3,3V de l'ESP32C3 pour alimenter le PX1122R. L'ESP32C3 sera alimenté au dos sur les connecteurs BAT + et - aux sorties out+ et out- du BMS via un interrupteur on/off 
+Retourner dans Tools >> Board >> Arduino Uno >>  ESP32 >> XIAO ESP32C3 (Tout en bas de la liste)
+Choisir ensuite dans Tools >> Port le port com correspondant a l'ESP32C3 branché en USB
 
-On peux aussi adapter ce module au ZED-F9P comme il est plus petit que celui de chez Ardusimple
+En bas a drpiye de la fenêtre d'Arduino IDE, vous devriez voir que l'ESP32C3 est connecté.
+la page [Getting started with ESP32](https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/) explique bien ces étapes.
+
+En faisant File >> open, on choisi ouvrir le fichier XIAO-ESP32C3-V2.ino du dossier XIAO-ESP32C3-V2 de mon GitHub, on le compile/télécharge sur l'ESP32C3 en cliquant sur le bouton blanc rond avec une fléche en haut à gauche de l'interface.
+On peut tester si il est bien détecté par un iPhone dans Sonarvision ou SWmaps avant de procéder a la soudure sur le PCB ou au câblage.
+SI on compte utiliser une récepteur PX1122R, il faut charger ke programme du dossier XIAO-ESP32C3-BLE.
+
+
+Pour le câblage on branche TX du ESP32C3 sur RXD du récepteur et RX de l'ESP32C3 sur TX du récepteur, pour l'alimentation on peut utiliser les sorties GND et 3,3V de l'ESP32C3 pour alimenter le récepteur. L'ESP32C3 sera alimenté au dos sur les connecteurs BAT + et - aux sorties out+ et out- du BMS via un interrupteur on/off 
+
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/ESP32C3-pin_map.png) ![](https://github.com/Francklin2/RTKanne/blob/main/Images/ESP32C3-battery_connect.png) 
 
