@@ -7,7 +7,7 @@ Le ZED-X20P se configure avec Ucenter 2, après avoir téléchargé la dernière
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/X20P-Connecter.JPG)
 
-Une fois le récepteur connecté, vérifiez le version du firmware affichées avec les infos de connexion, la dernière version est 2.10 (mai 2026), le firmware 2.10 ou ultérieur donne accès à la constellation Glonass et au Galileo HAS (High Accuracy Systèmes). Pour mettre à jour le firmware cliquez sur le cercle entre le bouton + et le pignon, Dans la fenêtre de mise a jour, ouvrez le fichier .bin de firmware que vous pouvez télécharger dans la partie ressources de la page ZED-X20P chez Ublox, cliquez ensuite sur UPDATE en bas a droite de la fenêtre. Une fois mis a jour vous devriez voir la nouvelle version s'afficher en haut a droite. La mise à jour reinitialise les réglages du récepteur.
+Une fois le récepteur connecté, vérifiez le version du firmware affichées avec les infos de connexion, la dernière version est 2.10 (mai 2026), le firmware 2.10 ou ultérieur donne accès à la constellation Glonass et au Galileo HAS (High Accuracy Systèmes). Pour mettre à jour le firmware cliquez sur le cercle entre le bouton + et le pignon, Dans la fenêtre Firmware Update, ouvrez le fichier .bin de firmware que vous pouvez télécharger dans la partie ressources de la page ZED-X20P chez Ublox, cliquez ensuite sur UPDATE en bas a droite de la fenêtre. Une fois mis a jour vous devriez voir la nouvelle version s'afficher en haut a droite. La mise à jour reinitialise les réglages du récepteur.
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/X20P-Update-Firmware.JPG)
  
@@ -15,13 +15,13 @@ Une fois à jour il faut configurer le ZED-X20P, cliquer sur le pignon en haut a
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/X20P-Connected.JPG)
 
-Vous pouvez importer le fichier de configuration présent sur le Github en cliquant sur Importer dans lzq saved configuration de la barre latérale.
+Vous pouvez importer le fichier de configuration onfig-ZED-X20P-FW2-10.ucf présent sur le Github en cliquant sur Importer dans les saved configuration de la barre latérale.
 
-![](https://github.com/Francklin2/RTKanne/blob/main/Images/20P-Import-config.JPG)
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/X20P-Import-config.JPG)
 
 La fenêtre des paramètres doit se charger, cliquer ensuite sur SEND en bas a droite, des feux verts de confirmation doivent s'afficher ensuite à gauche de chaque paramètres.   
 
-![](https://github.com/Francklin2/RTKanne/blob/main/Images/20P-Config.JPG)
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/X20P-Config.JPG)
 
 Vous pouvez vérifier que les paramètres on bien étés modifiés dans l'arborescence des paramètres.
 
