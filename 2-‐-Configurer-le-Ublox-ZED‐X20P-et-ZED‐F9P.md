@@ -43,6 +43,16 @@ CFG-UART1-ENABLED             Valeur 1 (Active le port série UART1)
 
 Si on a bien coché RAM BBR FLASH ces valeurs doivent se trouver dans les Layers 0 1 et 2 (le layer 7 est le preset usine).
   
+### Le Galileo HAS
+
+Le ZED-X20P permet l'utilisation du Galilei HAS (High Accuracy Systèmes) depuis la mise a jour du firmware 2.10 et permettrait d'obtenir une précision dans les 60 centimètres sans corrections extérieures et connexion internet. Actuellement le firmware ne permet pas de configurer et utiliser en même temps le RTK et le HAS, on doit choisir entre ces 2 modes de correction GNSS. L'application Sonarvision ne permet pas encore de faire les guidages en DGPS et HAS mais cela pourrait évoluer, il faut donc rester en RTK pour le moment. Si vous désirez faire des test en HAS, voici les réglages à effectuer:
+
+dans le sous menu de CFG-NAVCORR
+CFG-NAVCORR-ENABLE-HOST      Valeur 0 (False) c'est le paramètre qui bloque les corrections RTK
+CFG-NAVCORR-ENABLE-GAL-HAS   Valeur 1 (True) Ne semble pas bloquer le RTK si elle est activée
+
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/X20P-Config-HAS.JPG)
+
 
 
 ### Configuration du ZED-F9P
