@@ -1,7 +1,16 @@
 (English version is below)
-Pour communiquer avec le module bluetooth et les applications IOS et Android, le récepteur [Ublox ZED-F9R](https://gnss.store/zed-f9r-dead-reckoning-gnss-modules/274-elt0417.html) doit être configuré a l'aide du logiciel [Ublox U-Center](https://www.u-blox.com/en/product/u-center) pour le ZED-F9P et U-Center 2 pour le ZED-X20P, les menus de configurations sont similaires entre les 2 versions de U-center il est plus simple de le configurer avant de souder les câbles et le monter dans le boitier.
+Pour communiquer avec le module bluetooth et les applications IOS et Android, les récepteurs ZED-X20P ou ZED-F9P doivent être configuré a l'aide du logiciel [Ublox U-Center](https://www.u-blox.com/en/product/u-center) pour le ZED-F9P et U-Center 2 pour le ZED-X20P, les menus de configurations sont similaires entre les 2 versions de U-center il est plus simple de le configurer avant de souder les câbles et le monter dans le boitier.
+
+### Configuration du ZED-X20P
+
+Le ZED-X20P se configure avec Ucenter 2, après avoir téléchargé la dernière version et lancé Center 2, il faut connecter le récepteur à Center 2en cliquant sur le processeur en haut à gauche de la barre latérale pour faire apparaitre le menu de connexion, puis en cliquant sur le bouton + pour faire apparaître la fenêtre des "data source". Choisir le port COM de votre récepteur puis cliquer sur "ADD Source"
+
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/X20P-Connecter.JPG)
+
+### Configuration du ZED-F9P
 
 Le ZED-F9P se connecte a l'ordinateur via un cable USB-C et doit créer automatiquement un port com, un fois dans U-center il faut utiliser le bouton de connexion en haut a gauche et choisir le port com du ZED-F9P/X20P, a droite du bouton de connexion se trouve le bouton pour choisir la vitesse du port, par défaut la vitesse peut être de 38400 bauds ou 57600 bauds au lieu de 115200 bauds, il faut essayer différentes vitesses jusqu'a ce que la communication soit établie et que l'on voie des satellites s'afficher a droite de l'interface. Sur le X20P il faut ajouter et paramétrer le port de communication en haut a gauche de 'interface, cliquer ensuite sur le pignon pour faire apparaitre la fenêtre de paramètres.
+
 
 Boutons de connexion et vitesse de port (en bas, cliquer sur les petites flèches pour afficher le choix des ports com et vitesses)
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/Connect.JPG)
