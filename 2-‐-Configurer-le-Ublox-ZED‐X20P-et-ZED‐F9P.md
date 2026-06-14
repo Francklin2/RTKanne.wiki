@@ -11,7 +11,7 @@ Une fois le récepteur connecté, vérifiez le version du firmware affichées av
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/X20P-Update-Firmware.JPG)
  
-Une fois à jour il faut configurer le ZED-X20P, cliquer sur le pignon en haut a gauche pour ouvrir la fenêtre de configuration.
+Une fois à jour il faut configurer le ZED-X20P, cliquer sur le pignon en haut a gauche pour ouvrir la fenêtre de configuration, vérifiez que toutes les constellations et leurs fréquences sont actives (normalement le réglage par défaut est correct) puis cliquez sur Advanced Configuration dans la barre latérale.
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/X20P-Connected.JPG)
 
@@ -25,6 +25,23 @@ La fenêtre des paramètres doit se charger, cliquer ensuite sur SEND en bas a d
 
 Vous pouvez vérifier que les paramètres on bien étés modifiés dans l'arborescence des paramètres.
 
+### Configuration manuelle du ZED-X20P
+
+Pour configurer manuellement les paramètres du ZED-X20P, sélectionnez les paramètre dans l'arborescence, modifiez le dans la partie droite de la fenêtre, cochez bien RAM,BBR,FLASH pour que la modification reste en mémoire après avoir débranché le récepteur, cliquez sur SET pour l'ajouter à la liste des réglages à envoyer, vous pouvez ajouter plusieurs réglages a la liste. pour les envoyer au récepteur cliquer sur SEND en bas a droite, des faux verts doivent s'afficher à gauche des réglages pour confirmer la mise à jour des paramètres.
+Les paramètres à modifier pour que le récepteur envoie bien ses donnée au Bluetooth sont:  
+
+CFG-MSGOUT-NMEA-ID-GGA-UART1  Valeur 1
+CFG-MSGOUT-NMEA-ID-GSA-UART1  Valeur 1
+CFG-MSGOUT-NMEA-ID-GST-UART1  Valeur 1
+CFG-MSGOUT-NMEA-ID-RMC-UART1  Valeur 1
+CFG-MSGOUT-NMEA-ID-VTG-UART1  Valeur 1
+CFG-NAVSPG-DYNMODEL.          Valeur 3 (PED ppur pedestrian)
+CFG-RATE-MEAS.                Valeur 200 (Pour 200 millisecondes soit unefréquence de 5 HZ du récepteur)
+CFG-SBAS-USE-DIFFCORR.        Valeur 1. (Pour utiliser les corrections DGPS SBAS)
+CFG-UART1-BAUDRATE.           Valeur 115200 (Régle le débit du port série à 115200 Bauds pour le Bluetooth)
+CFG-UART1-ENABLED             Valeur 1 (Active le port série UART1)
+
+Si on a bien coché RAM BBR FLASH ces valeurs doivent se trouver dans les Layers 0 1 et 2 (le layer 7 est le preset usine).
   
 
 
