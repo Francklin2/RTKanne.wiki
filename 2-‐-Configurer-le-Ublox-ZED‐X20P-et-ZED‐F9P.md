@@ -3,7 +3,7 @@ Pour communiquer avec le module bluetooth et les applications IOS et Android, le
 
 ### Configuration du ZED-X20P
 
-Le ZED-X20P se configure avec Ucenter 2, après avoir téléchargé la dernière version et lancé Center 2, il faut connecter le récepteur à Center 2en cliquant sur le processeur en haut à gauche de la barre latérale pour faire apparaitre le menu de connexion, puis en cliquant sur le bouton + pour faire apparaître la fenêtre des "data source". Choisir le port COM de votre récepteur puis cliquer sur "ADD Source"
+Le ZED-X20P se configure avec Ucenter 2, après avoir téléchargé la dernière version et lancé Center 2, il faut connecter le récepteur à Center 2en cliquant sur le processeur en haut à gauche de la barre latérale pour faire apparaitre le menu de connexion, puis en cliquant sur le bouton + pour faire apparaître la fenêtre des "data source". Choisir le port COM de votre récepteur puis cliquer sur "ADD DEVICE"
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/X20P-Connecter.JPG)
 
