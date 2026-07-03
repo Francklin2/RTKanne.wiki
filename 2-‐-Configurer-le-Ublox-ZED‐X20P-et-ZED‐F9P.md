@@ -1,6 +1,8 @@
 (English version is below)
 Pour communiquer avec le module bluetooth et les applications IOS et Android, les récepteurs ZED-X20P ou ZED-F9P doivent être configuré a l'aide du logiciel [Ublox U-Center](https://www.u-blox.com/en/product/u-center) pour le ZED-F9P et U-Center 2 pour le ZED-X20P, les menus de configurations sont similaires entre les 2 versions de U-center il est plus simple de le configurer avant de souder les câbles et le monter dans le boitier.
 
+**ATTENTION** _Si le ZED-X20P est déjà monté sur le PCB, il ne faut pas allumer la batterie et il faut enlever le jumper près de l'ESP32C3_
+
 ### Configuration du ZED-X20P
 
 Le ZED-X20P se configure avec Ucenter 2, après avoir téléchargé la dernière version et lancé Center 2, il faut connecter le récepteur à Center 2 en cliquant sur le processeur en haut à gauche de la barre latérale pour faire apparaitre le menu de connexion, puis en cliquant sur le bouton + pour faire apparaître la fenêtre des "data source". Choisir le port COM de votre récepteur puis cliquer sur "ADD DEVICE"
