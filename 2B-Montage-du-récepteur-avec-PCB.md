@@ -37,10 +37,8 @@ _**Si vous devez programmer le ZED-X20P une fois le montage fini, ne pas allumer
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/PCB-Couper-pins.jpg)
 
-![](https://github.com/Francklin2/RTKanne/blob/main/Images/PCB-Presque-fini.jpg)
-
 Vous pouvez ne souder que le BMS USB et le régulateur, brancher la batterie et l'interrupteur et ajouter le cavalier pour test l'alimentation de l'ESP32C3 et du ZED-X20P avant de les souder  
    
-
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/PCB-Presque-fini.jpg)
 
  
