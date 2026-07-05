@@ -23,7 +23,7 @@ _**Si vous devez programmer le ZED-X20P une fois le montage fini, ne pas allumer
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/PCB-Soudé-dessus.jpg)
 
-- A l'aide d'une petite pinceou d'un tournevis très fin, enlevez les supports plastiques des pins
+- A l'aide d'une petite pinceou d'un tournevis très fin, enlevez les supports plastiques des pins, sauf pour les 2 connecteurs de batterie et d'interrupteur
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/PCB-Enlever-plastique-pin.jpg)
 
