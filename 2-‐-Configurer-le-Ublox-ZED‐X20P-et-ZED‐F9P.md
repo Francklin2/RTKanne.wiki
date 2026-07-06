@@ -45,6 +45,7 @@ CFG-RATE-MEAS.                Valeur 200 (Pour 200 millisecondes soit unefréque
 CFG-SBAS-USE-DIFFCORR.        Valeur 1. (Pour utiliser les corrections DGPS SBAS)
 CFG-UART1-BAUDRATE.           Valeur 115200 (Régle le débit du port série à 115200 Bauds pour le Bluetooth)
 CFG-UART1-ENABLED             Valeur 1 (Active le port série UART1)
+CFG-UART1OUTPROT-UBX.         Valeur 0 (Désactive les données UBX pour UART1 pour limiter le débit Bluetooth-
 
 Si on a bien coché RAM BBR FLASH ces valeurs doivent se trouver dans les Layers 0 1 et 2 (le layer 7 est le preset usine).
   
