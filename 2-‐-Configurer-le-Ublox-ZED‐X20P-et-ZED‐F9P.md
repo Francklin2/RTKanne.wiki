@@ -17,7 +17,7 @@ Une fois à jour il faut configurer le ZED-X20P, cliquer sur le pignon en haut a
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/X20P-Connected.JPG)
 
-Vous pouvez importer le fichier de configuration onfig-ZED-X20P-FW2-10.ucf présent sur le Github en cliquant sur Importer dans les saved configuration de la barre latérale.
+Vous pouvez importer le fichier de configuration onfig-ZED-X20P-FW2-10.ucf présent sur le dossier Config-ZED-X20P du Github en cliquant sur Importer dans les saved configuration de la barre latérale.
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/X20P-Import-config.JPG)
 
@@ -27,7 +27,7 @@ La fenêtre des paramètres doit se charger, cliquer ensuite sur SEND en bas a d
 
 Vous pouvez vérifier que les paramètres on bien étés modifiés dans l'arborescence des paramètres.
 
-Une fois cette configuration chargée, vous devez en charger une seconde pour completer la configuration (je l'ai ajoutée pour éviter les déconnexions si on utilise au un casque audio), cliquez nouveau sur impôrter une configuration et choisissez le fichier UART1-OUT-NO-UBX.ucf, cliquez sur SEND pour envoyer la configuration. 
+Une fois cette configuration chargée, vous devez en charger une seconde pour completer la configuration (je l'ai ajoutée pour éviter les déconnexions si on utilise au un casque audio), cliquez nouveau sur importer une configuration et choisissez le fichier UART1-OUT-NO-UBX.ucf présent sur le dossier Config-ZED-X20P du Github, cliquez sur SEND pour envoyer la configuration. 
 
 
 ### Configuration manuelle du ZED-X20P
