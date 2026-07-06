@@ -27,6 +27,9 @@ La fenêtre des paramètres doit se charger, cliquer ensuite sur SEND en bas a d
 
 Vous pouvez vérifier que les paramètres on bien étés modifiés dans l'arborescence des paramètres.
 
+Une fois cette configuration chargée, vous devez en charger une seconde pour completer la configuration (je l'ai ajoutée pour éviter les déconnexions si on utilise au un casque audio), cliquez nouveau sur impôrter une configuration et choisissez le fichier UART1-OUT-NO-UBX.ucf, cliquez sur SEND pour envoyer la configuration. 
+
+
 ### Configuration manuelle du ZED-X20P
 
 Pour configurer manuellement les paramètres du ZED-X20P, sélectionnez les paramètre dans l'arborescence, modifiez le dans la partie droite de la fenêtre, cochez bien RAM,BBR,FLASH pour que la modification reste en mémoire après avoir débranché le récepteur, cliquez sur SET pour l'ajouter à la liste des réglages à envoyer, vous pouvez ajouter plusieurs réglages a la liste. pour les envoyer au récepteur cliquer sur SEND en bas a droite, des faux verts doivent s'afficher à gauche des réglages pour confirmer la mise à jour des paramètres.
