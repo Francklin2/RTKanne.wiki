@@ -35,17 +35,27 @@ Une fois cette configuration chargée, vous devez en charger une seconde pour co
 Pour configurer manuellement les paramètres du ZED-X20P, sélectionnez les paramètre dans l'arborescence, modifiez le dans la partie droite de la fenêtre, cochez bien RAM,BBR,FLASH pour que la modification reste en mémoire après avoir débranché le récepteur, cliquez sur SET pour l'ajouter à la liste des réglages à envoyer, vous pouvez ajouter plusieurs réglages a la liste. pour les envoyer au récepteur cliquer sur SEND en bas a droite, des faux verts doivent s'afficher à gauche des réglages pour confirmer la mise à jour des paramètres.
 Les paramètres à modifier pour que le récepteur envoie bien ses donnée au Bluetooth sont:  
 
-CFG-MSGOUT-NMEA-ID-GGA-UART1  Valeur 1  (Données NMEA, nombre de satellites et Fix)
-CFG-MSGOUT-NMEA-ID-GSA-UART1  Valeur 0. (supprimé pour limiter le débit sur le Bluetooth)
-CFG-MSGOUT-NMEA-ID-GST-UART1  Valeur 1. (Donne les infos de précision de position)
-CFG-MSGOUT-NMEA-ID-RMC-UART1  Valeur 1
-CFG-MSGOUT-NMEA-ID-VTG-UART1  Valeur 1. (Données de cap en déplacement)
-CFG-NAVSPG-DYNMODEL.          Valeur 3 (PED ppur pedestrian)
-CFG-RATE-MEAS.                Valeur 200 (Pour 200 millisecondes soit unefréquence de 5 HZ du récepteur)
-CFG-SBAS-USE-DIFFCORR.        Valeur 1. (Pour utiliser les corrections DGPS SBAS)
-CFG-UART1-BAUDRATE.           Valeur 115200 (Régle le débit du port série à 115200 Bauds pour le Bluetooth)
-CFG-UART1-ENABLED             Valeur 1 (Active le port série UART1)
-CFG-UART1OUTPROT-UBX.         Valeur 0 (Désactive les données UBX pour UART1 pour limiter le débit Bluetooth-
+ - CFG-MSGOUT-NMEA-ID-GGA-UART1  Valeur 1  (Données NMEA, nombre de satellites et Fix)
+
+ - CFG-MSGOUT-NMEA-ID-GSA-UART1  Valeur 0. (supprimé pour limiter le débit sur le Bluetooth)
+
+ - CFG-MSGOUT-NMEA-ID-GST-UART1  Valeur 1. (Donne les infos de précision de position)
+
+ - CFG-MSGOUT-NMEA-ID-RMC-UART1  Valeur 1
+
+ - CFG-MSGOUT-NMEA-ID-VTG-UART1  Valeur 1. (Données de cap en déplacement)
+
+ - CFG-NAVSPG-DYNMODEL.          Valeur 3 (PED ppur pedestrian)
+
+ - CFG-RATE-MEAS.                Valeur 200 (Pour 200 millisecondes soit unefréquence de 5 HZ du récepteur)
+
+ - CFG-SBAS-USE-DIFFCORR.        Valeur 1. (Pour utiliser les corrections DGPS SBAS)
+
+ - CFG-UART1-BAUDRATE.           Valeur 115200 (Régle le débit du port série à 115200 Bauds pour le Bluetooth)
+
+ - CFG-UART1-ENABLED             Valeur 1 (Active le port série UART1)
+
+ - CFG-UART1OUTPROT-UBX.         Valeur 0 (Désactive les données UBX pour UART1 pour limiter le débit Bluetooth-
 
 Si on a bien coché RAM BBR FLASH ces valeurs doivent se trouver dans les Layers 0 1 et 2 (le layer 7 est le preset usine).
   
