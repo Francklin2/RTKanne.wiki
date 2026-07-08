@@ -18,6 +18,8 @@ _** Si vous devez programmer le ZED-X20P une fois le montage fini, ne pas allume
 
 - Le PCB imprimé chez Aisler à 3 perçages au diamètre 3mm standart au lieu de 5 mm requis pour bien s'emboiter sur les supports du boitier, vous devez les réaléser en utilisant en premier un foret de 4mm puis 5mm pour ne pas risquer de casser le PCB (si vous avez du 3,5mm/4mm/4,5mm/533 c'est encore mieux)
 
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/PCB-Percage.jpg)
+
 - Vous pouvez ensuite souder les pins 2,54mm sur le PCB du coté des marquages d'emplacement de carte, comme tous les connecteurs ne sont pas utilisés, vous pouvez ne souder qu'une partie des pins comme sur les photos ci-dessous
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/PCB-Soudé-dessous.jpg)
@@ -39,3 +41,13 @@ _** Si vous devez programmer le ZED-X20P une fois le montage fini, ne pas allume
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/PCB-Couper-pins.jpg)
 
 Vous pouvez ne souder que le BMS USB et le régulateur, brancher la batterie et l'interrupteur et ajouter le cavalier pour test l'alimentation de l'ESP32C3 et du ZED-X20P avant de les souder  
+
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/PCB-Connexion-batterie.jpg)
+
+Ajouter le Jumper d'alimentation de l'ESP32C3, il doit faire la hauteur de l'ESP32C3, limez le si il est tro^haut.
+
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/PCB-Jumper.jpg)
+
+Le montage du PCB est terminé, vous pouvez le tester avant de la monter dans le boitier avec 3 vis M2,5x5 et des rondelles M3x7
+
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/PCB-Fini.jpg) 
