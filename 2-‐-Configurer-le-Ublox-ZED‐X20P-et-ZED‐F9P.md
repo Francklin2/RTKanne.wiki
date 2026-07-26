@@ -28,6 +28,7 @@ La fenêtre des paramètres doit se charger, cliquer ensuite sur SEND en bas a d
 Vous pouvez vérifier que les paramètres on bien étés modifiés dans l'arborescence des paramètres.
 
 Une fois cette configuration chargée, vous devez en charger une seconde pour completer la configuration (je l'ai ajoutée pour éviter les déconnexions si on utilise au un casque audio), cliquez nouveau sur importer une configuration et choisissez le fichier UART1-OUT-NO-UBX.ucf présent sur le dossier Config-ZED-X20P du Github, cliquez sur SEND pour envoyer la configuration. 
+PS: J'ai du désactiver en plus les trames GLL et VTG, vérifier manuellement si elle sont bien désactivées 
 
 
 ### Configuration manuelle du ZED-X20P
@@ -37,13 +38,16 @@ Les paramètres à modifier pour que le récepteur envoie bien ses donnée au Bl
 
  - CFG-MSGOUT-NMEA-ID-GGA-UART1  Valeur 1  (Données NMEA, nombre de satellites et Fix)
 
- - CFG-MSGOUT-NMEA-ID-GSA-UART1  Valeur 0. (supprimé pour limiter le débit sur le Bluetooth)
+- CFG-MSGOUT-NMEA-ID-GLL-UART1  Valeur 0. (supprimé pour limiter le débit sur le Bluetooth)
+
+ 
+- CFG-MSGOUT-NMEA-ID-GSA-UART1  Valeur 0. (supprimé pour limiter le débit sur le Bluetooth)
 
  - CFG-MSGOUT-NMEA-ID-GST-UART1  Valeur 1. (Donne les infos de précision de position)
 
  - CFG-MSGOUT-NMEA-ID-RMC-UART1  Valeur 1
 
- - CFG-MSGOUT-NMEA-ID-VTG-UART1  Valeur 1. (Données de cap en déplacement)
+ - CFG-MSGOUT-NMEA-ID-VTG-UART1  Valeur 0. (Supprimé, données de cap en déplacement)
 
  - CFG-NAVSPG-DYNMODEL.          Valeur 3 (PED ppur pedestrian)
 
@@ -61,7 +65,7 @@ Si on a bien coché RAM BBR FLASH ces valeurs doivent se trouver dans les Layers
   
 ### Le Galileo HAS
 
-Le ZED-X20P permet l'utilisation du Galileo HAS (High Accuracy Systèmes) depuis la mise a jour du firmware 2.10 et permettrait d'obtenir une précision dans les 60 centimètres sans corrections extérieures et connexion internet. Actuellement le firmware ne permet pas de configurer et utiliser en même temps le RTK et le HAS, on doit choisir entre ces 2 modes de correction GNSS. L'application Sonarvision ne permet pas encore de faire les guidages en DGPS et HAS mais cela pourrait évoluer, il faut donc rester en RTK pour le moment. Si vous désirez faire des test en HAS, voici les réglages à effectuer:
+Le ZED-X20P permet l'utilisation du Galileo HAS (High Accuracy Systèmes) depuis la mise a jour du firmware 2.10 et permettrait d'obtenir une précision dans les 50 centimètres sans corrections extérieures et connexion internet. Actuellement le firmware ne permet pas de configurer et utiliser en même temps le RTK et le PPP HAS, on doit choisir entre ces 2 modes de correction GNSS. Sans utiliser le PPP la précision du DGPS reste suffisante pour le guidage piéton Si vous désirez faire des test en HAS, voici les réglages à effectuer:
 
 dans le sous menu de CFG-NAVCORR
 
