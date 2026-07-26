@@ -16,7 +16,7 @@ _** Si vous devez programmer le ZED-X20P une fois le montage fini, ne pas allume
 
 ### Détails de l'assemblage du PCB
 
-- Le PCB imprimé chez Aisler à 3 perçages au diamètre 3mm standart au lieu de 5 mm requis pour bien s'emboiter sur les supports du boitier, vous devez les réaléser en utilisant en premier un foret de 4mm puis 5mm pour ne pas risquer de casser le PCB (si vous avez du 3,5mm/4mm/4,5mm/533 c'est encore mieux)
+- Le PCB imprimé chez Aisler à 3 perçages au diamètre 3mm standard au lieu de 5 mm requis pour bien s'emboiter sur les supports du boitier, vous devez les réaléser en utilisant en premier un foret de 4mm puis 5mm pour ne pas risquer de casser le PCB (si vous avez du 3,5mm/4mm/4,5mm/533 c'est encore mieux)
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/PCB-Percage.jpg)
 
@@ -26,13 +26,13 @@ _** Si vous devez programmer le ZED-X20P une fois le montage fini, ne pas allume
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/PCB-Soudé-dessus.jpg)
 
-- A l'aide d'une petite pinceou d'un tournevis très fin, enlevez les supports plastiques des pins, sauf pour les 2 connecteurs de batterie et d'interrupteur
+- A l'aide d'une petite pince ou d'un tournevis très fin, enlevez les supports plastiques des pins, sauf pour les 2 connecteurs de batterie et d'interrupteur
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/PCB-Enlever-plastique-pin.jpg)
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/PCB-Pin-fini.jpg)
 
-- Découpez une feuille de plastique type couverture de reliure (un peu rigide et épais) de quoi couvrir le PCB jusqu'au connecteurs batteries et interrupteur. Aidez vous d'une petite pince pour enfoncer le plastique sur les pins, après chaque êrcage remonter la feuille en haut des pins pour que les trous soient correctement écartés et que la feuille ne gondole pas une fois plaquée au PCB, elle évitera ensuite à la soudure de ne pas couler entre les PCB et écartera les cartes et le PCB de 0,8 mm.
+- Découpez une feuille de plastique type couverture de reliure (un peu rigide et épais) de quoi couvrir le PCB jusqu'au connecteurs batterie et interrupteur. Aidez vous d'une petite pince pour enfoncer le plastique sur les pins, après chaque percage remonter la feuille en haut des pins pour que les trous soient correctement écartés et que la feuille ne gondole pas une fois plaquée au PCB, elle évitera ensuite à la soudure de ne pas couler entre les PCB et écartera les cartes et le PCB de 0,8 mm.
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/PCB-Plastique.jpg)
 
@@ -40,7 +40,7 @@ Plaquer au mieux le plastique pour l'ajuster au PCB
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/PCB-avec-Plastique.jpg)
 
-- Vous pouvez commencer à souder les cartes sur le PCB et couper le haut des pins au dessus des soudures NE PAS COUPER LES 2 PINS POUR LE CAVALIER A COTE DE L'ESP32C3 attention au sens du régulateur Pololu
+- Vous pouvez commencer à souder les cartes sur le PCB et couper le haut des pins au dessus des soudures NE PAS COUPER LES 2 PINS POUR LE CAVALIER A COTE DE L'ESP32C3 attention au sens du régulateur Pololu (un des connecteur fait un angle qui sert de repère)
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/PCB-Couper-pins.jpg)
 
@@ -67,7 +67,7 @@ Le montage du PCB est terminé, vous pouvez le tester avant de la monter dans le
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/PCB-boitier-avec-vis.jpg)
 
-- Coller l'antenne dans le bas du capot (elle est autocollante), Mettez un scotch double face sur le haut de la batterie et coller la batterie au capot.
+- Coller l'antenne de l'ESP32C3 dans le bas du capot (elle est autocollante), Mettez un scotch double face sur le haut de la batterie et coller la batterie au capot.
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/Capot-avec-antenne-batterie.jpg)
 
