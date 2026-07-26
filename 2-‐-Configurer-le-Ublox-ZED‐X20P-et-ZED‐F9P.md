@@ -62,6 +62,7 @@ Les paramètres à modifier pour que le récepteur envoie bien ses donnée au Bl
  - CFG-UART1OUTPROT-UBX.         Valeur 0 (Désactive les données UBX pour UART1 pour limiter le débit Bluetooth-
 
 Si on a bien coché RAM BBR FLASH ces valeurs doivent se trouver dans les Layers 0 1 et 2 (le layer 7 est le preset usine).
+De nombreuses trames ont été supprimées afin de limiter le débit Bluetooth si on utilise un casque audio avec le RTK et d'éviter les pertes de connexion avec le récepteur depuis IOS 26
   
 ### Le Galileo HAS
 
