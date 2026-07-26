@@ -36,9 +36,18 @@ _** Si vous devez programmer le ZED-X20P une fois le montage fini, ne pas allume
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/PCB-Plastique.jpg)
 
-- Vous pouvez commencer à souder les cartes sur le PCB et couper le haut des pins au dessus des soudures NE PAS COUPER LES 2 PINS POUR LE CAVALIER A COTE DE L'ESP32C3
+Plaquer au mieux le plastique pour l'ajuster au PCB
+
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/PCB-avec-Plastique.jpg)
+
+- Vous pouvez commencer à souder les cartes sur le PCB et couper le haut des pins au dessus des soudures NE PAS COUPER LES 2 PINS POUR LE CAVALIER A COTE DE L'ESP32C3 attention au sens du régulateur Pololu
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/PCB-Couper-pins.jpg)
+
+- soudez ensuite les câbles avec connecteurs sur la batterie et l'interrupteur, ajuster les longueurs de câble pour pouvoir poser la batterie à coté du boitier et pour le câble de l'interrupteur juste la longueur pour aller au connecteur du PCB 
+
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/Cablage-batterie-switch.jpg)
+
 
 Vous pouvez ne souder que le BMS USB et le régulateur, brancher la batterie et l'interrupteur et ajouter le cavalier pour test l'alimentation de l'ESP32C3 et du ZED-X20P avant de les souder (le câble dessiné en blanc sur le PXB est le positif de la batterie) 
 
@@ -46,10 +55,22 @@ _N'hésitez pas à vérifier au testeur les soudure et si il n'y a pas de court 
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/PCB-Connexion-batterie.jpg)
 
-Ajouter le Jumper d'alimentation de l'ESP32C3, il doit faire la hauteur de l'ESP32C3, limez le si il est trop haut.
+Ajouter le Jumper d'alimentation de l'ESP32C3, il doit faire la hauteur de l'ESP32C3, limez le si il est trop haut, couper la longueur de pin qui dépasse. le jumper doit avoir la même auteur que l'ESP32C3 pour ne pas frotter sur la batterie une fois le capot fermé.
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/PCB-Jumper.jpg)
 
-Le montage du PCB est terminé, vous pouvez le tester avant de la monter dans le boitier avec 3 vis M2,5x5 et des rondelles M3x7
+Le montage du PCB est terminé, vous pouvez le tester avant de la monter dans le boitier 
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/PCB-Fini.jpg) 
+
+- Monter le PCB dans le boitier et fixez le avec 3 vis M2,5x5 et des rondelles M3x7
+
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/PCB-boitier-avec-vis.jpg)
+
+- Coller l'antenne dans le bas du capot (elle est autocollante), Mettez un scotch double face sur le haut de la batterie et coller la batterie au capot.
+
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/Capot-avec-antenne-batterie.jpg)
+
+- Le récepteur est monté vous pouvez refermer le capot en rangeant bien les câbles de la batterie et fixer le capot avec 4 vis tête fraisée M2,5x8
+
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/Boitier-et-capot-finis.jpg)   
