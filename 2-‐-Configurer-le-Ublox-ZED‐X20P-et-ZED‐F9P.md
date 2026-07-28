@@ -47,7 +47,7 @@ Les paramètres à modifier pour que le récepteur envoie bien ses donnée au Bl
 
  - CFG-MSGOUT-NMEA-ID-RMC-UART1  Valeur 1
 
- - CFG-MSGOUT-NMEA-ID-VTG-UART1  Valeur 0. (Supprimé, données de cap en déplacement)
+ - CFG-MSGOUT-NMEA-ID-VTG-UART1  Valeur 1. (Données de cap en déplacement)
 
  - CFG-NAVSPG-DYNMODEL.          Valeur 3 (PED ppur pedestrian)
 
