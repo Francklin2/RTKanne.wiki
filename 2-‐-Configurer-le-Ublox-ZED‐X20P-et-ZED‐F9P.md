@@ -41,13 +41,13 @@ Les paramètres à modifier pour que le récepteur envoie bien ses donnée au Bl
 - CFG-MSGOUT-NMEA-ID-GLL-UART1  Valeur 0. (supprimé pour limiter le débit sur le Bluetooth)
 
  
-- CFG-MSGOUT-NMEA-ID-GSA-UART1  Valeur 0. (supprimé pour limiter le débit sur le Bluetooth)
+- CFG-MSGOUT-NMEA-ID-GSA-UART1  Valeur 1. (Données du nombre et état des satellites)
 
  - CFG-MSGOUT-NMEA-ID-GST-UART1  Valeur 1. (Donne les infos de précision de position)
 
- - CFG-MSGOUT-NMEA-ID-RMC-UART1  Valeur 1
+ - CFG-MSGOUT-NMEA-ID-RMC-UART1  Valeur 0. (supprimé pour limiter le débit sur le Bluetooth)
 
- - CFG-MSGOUT-NMEA-ID-VTG-UART1  Valeur 1. (Données de cap en déplacement)
+ - CFG-MSGOUT-NMEA-ID-VTG-UART1  Valeur 1. (Données de cap et vitesse en déplacement)
 
  - CFG-NAVSPG-DYNMODEL.          Valeur 3 (PED ppur pedestrian)
 
