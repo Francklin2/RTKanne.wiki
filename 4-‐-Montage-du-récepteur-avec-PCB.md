@@ -71,6 +71,6 @@ Le montage du PCB est terminé, vous pouvez le tester avant de la monter dans le
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/Capot-avec-antenne-batterie.jpg)
 
-- Le récepteur est monté vous pouvez refermer le capot en rangeant bien les câbles de la batterie et fixer le capot avec 4 vis tête fraisée M2,5x8
+- Le récepteur est monté vous pouvez refermer le capot en rangeant bien les câbles de la batterie et fixer le capot avec 4 vis tête fraisée M1,5x8
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/Boitier-et-capot-finis.jpg)   
