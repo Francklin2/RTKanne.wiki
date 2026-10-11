@@ -66,13 +66,13 @@ De nombreuses trames ont été supprimées afin de limiter le débit Bluetooth s
   
 ### Le Galileo HAS
 
-Le ZED-X20P permet l'utilisation du Galileo HAS (High Accuracy Systèmes) depuis la mise a jour du firmware 2.10 et permettrait d'obtenir une précision dans les 50 centimètres sans corrections extérieures et connexion internet. Actuellement le firmware ne permet pas de configurer et utiliser en même temps le RTK et le PPP HAS, on doit choisir entre ces 2 modes de correction GNSS. Sans utiliser le PPP la précision du DGPS reste suffisante pour le guidage piéton Si vous désirez faire des test en HAS, voici les réglages à effectuer:
+Le ZED-X20P permet l'utilisation du Galileo HAS (High Accuracy Systèmes) depuis la mise a jour du firmware 2.10/2.11 et permet d'obtenir une précision dans les 15 centimètres sans corrections extérieures et connexion internet. la version 2.11 le firmware permet de configurer et utiliser en même temps le RTK et le Galileo HAS, si le X20P perds la connexion NTRIP et le RTK, il bascule automatiquement sur le HAS et on obtient un RTK Float/Fix avec le HAS. Voici les réglages à effectuer:
 
 dans le sous menu de CFG-NAVCORR
 
-CFG-NAVCORR-ENABLE-HOST      Valeur 1 (true) Conseillé à 0 mais fonctionne quand même à 1 (0 bloque les corrections RTK)
+CFG-NAVCORR-ENABLE-HOST      Valeur 1 (true) (0 bloque les corrections RTK)
 
-CFG-NAVCORR-ENABLE-GAL-HAS   Valeur 1 (True) Ne semble pas bloquer le RTK si elle est activée
+CFG-NAVCORR-ENABLE-GAL-HAS   Valeur 1 (True) 
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/X20P-Config-HAS.JPG)
 
