@@ -17,7 +17,7 @@ Aller ensuite dans le menu Tools >> Board >> Boards Manager rechercher ESP32 et 
 Retourner dans Tools >> Board >> Arduino Uno >>  ESP32 >> XIAO ESP32C3 (Tout en bas de la liste)
 Choisir ensuite dans Tools >> Port le port com correspondant a l'ESP32C3 branché en USB
 
-En bas a drpiye de la fenêtre d'Arduino IDE, vous devriez voir que l'ESP32C3 est connecté.
+En bas a droite de la fenêtre d'Arduino IDE, vous devriez voir que l'ESP32C3 est connecté.
 la page [Getting started with ESP32](https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/) explique bien ces étapes.
 
 En faisant File >> open, on choisi ouvrir le fichier XIAO-ESP32C3-V2.ino du dossier XIAO-ESP32C3-V2 de mon GitHub, on le compile/télécharge sur l'ESP32C3 en cliquant sur le bouton blanc rond avec une fléche en haut à gauche de l'interface.
