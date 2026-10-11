@@ -63,7 +63,7 @@ Le montage du PCB est terminé, vous pouvez le tester avant de la monter dans le
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/PCB-Fini.jpg) 
 
-- Monter le PCB dans le boitier et fixez le avec 3 vis M2,5x5 et des rondelles M3x7
+- Ajouter le bouchon du port USB-C au boitier puis monter le PCB dans le boitier et fixez le avec 3 vis M2,5x5 et des rondelles M3x7
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/PCB-boitier-avec-vis.jpg)
 
