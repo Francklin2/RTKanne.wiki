@@ -22,13 +22,15 @@ la page [Getting started with ESP32](https://wiki.seeedstudio.com/XIAO_ESP32C3_G
 
 En faisant File >> open, on choisi ouvrir le fichier XIAO-ESP32C3-V2.ino du dossier XIAO-ESP32C3-V2 de mon GitHub, on le compile/télécharge sur l'ESP32C3 en cliquant sur le bouton blanc rond avec une fléche en haut à gauche de l'interface.
 On peut tester si il est bien détecté par un iPhone dans Sonarvision ou SWmaps avant de procéder a la soudure sur le PCB ou au câblage.
-SI on compte utiliser une récepteur PX1122R, il faut charger ke programme du dossier XIAO-ESP32C3-BLE.
+SI on compte utiliser une récepteur PX1122R, il faut charger ke programme du dossier XIAO-ESP32C3-BLE. Si on a ajouté les résistances pour la lecture du niveau de la batterie (détails dans le chapitre montage du BlueRTK avec PCB), il faudra charger le programme du dossier XIAO_ESP32C3_Vbatt_V2_2
 
 
 Pour le câblage on branche TX du ESP32C3 sur RXD du récepteur et RX de l'ESP32C3 sur TX du récepteur, pour l'alimentation on peut utiliser les sorties GND et 3,3V de l'ESP32C3 pour alimenter le récepteur. L'ESP32C3 sera alimenté au dos sur les connecteurs BAT + et - aux sorties out+ et out- du BMS via un interrupteur on/off 
 
 
-![](https://github.com/Francklin2/RTKanne/blob/main/Images/ESP32C3-pin_map.png) ![](https://github.com/Francklin2/RTKanne/blob/main/Images/ESP32C3-battery_connect.png) 
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/ESP32C3-pin_map.png) 
+
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/ESP32C3-battery_connect.png) 
 
 Le schéma de câblage avec l'ESP32C3 est similaire à celui avec le module Ardusimple mis à part le placement des pins de l'ESP32C3
 
