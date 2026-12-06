@@ -36,4 +36,9 @@ Le schéma de câblage avec l'ESP32C3 est similaire à celui avec le module Ardu
 
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/Schema_GNSS_ESP32C3.jpg)
+
+Version modifiée du schéma avec pont diviseur pour la lecture du niveau de la batterie
+
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/Schema_X20P_ESP32C3_Vbatt.jpg)
+
   
