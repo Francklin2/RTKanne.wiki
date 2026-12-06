@@ -1,13 +1,13 @@
-La version du récepteur avec PCB est recommandée pour obtenir un montage plus simple et plus fiable, notamment au niveau du port de charge USB.
-
+La version du récepteur avec PCB est recommandée pour obtenir un montage plus simple et plus fiable, notamment au niveau du port de charge USB. La dernière évolution est la lecture du niveau de la batterie par l'ajout de 2 résistances câblées sur le PCB (voir en fin de chapitre) 
+ 
 ### Résumé des étapes de montage
 
 - 1 Imprimer le boitier et le capot (c'est long donc on peut en profiter pour avancer sur les autres étapes)
 
-- 2 Programmer le récepteur ZED-X20P et l'ESP32C3, voir les détails dans les chapitres 2/3 dédiés (Le port USB-C ne sera accessible qu'avec un câble USB-C coudé un fois soudé sur le PCB, il est donc plus simple de le programmer et le mettre à jour avant, idem pour l'ESP32C3, il faudra enlever le PCB du boitier pour accéder à son port USB-C)
+- 2 Programmer le récepteur ZED-X20P et l'ESP32C3, voir les détails dans les chapitres 2/3 dédiés (Le port USB-C ne sera accessible qu'avec un câble USB-C coudé un fois soudé sur le PCB, il est donc plus simple de le programmer et le mettre à jour avant, idem pour l'ESP32C3, il faudra enlever le PCB du boitier pour accéder à son port USB-C). Si vous ajoutez les résistances pour la lecture du niveau de la batterie vous devrez charger le code du dossier XIAO_ESP32C3_Vbatt_V2_2 
 
-_** Si vous devez programmer le ZED-X20P une fois le montage fini, ne pas allumer la batterie et retirer le jumper près de l'ESP32C3 (Risque d'endommager le régulateur 3,3V) **_
-- 3 souder les pins 2,54mm sur le PCB, enlever la cale en plastique des pins, poser une feuille de plastique sur le PCB (type couverture de reliure), puis souder les cartes sur les pins
+_** Si vous devez programmer le ZED-X20P ou l'ESP32C3 une fois le montage fini, ne pas allumer la batterie et retirer le jumper près de l'ESP32C3 (Risque d'endommager le régulateur 3,3V) **_
+- 3 souder les pins 2,54mm sur le PCB, enlever la cale en plastique des pins, poser une feuille de plastique sur le PCB (type couverture de reliure), puis souder les cartes sur les pins. Vous pouvez aussi ajouter les 2 résistances câblées pour la lecture du niveau de la batterie (voir en fin de chapitre)
 - 4 Souder les câbles avec connecteurs JST XH sur la batterie et l'interrupteur 
 - 5 Monter le PCB dans le boitier
 - 6 Branchez la batterie et l'interrupteur sur le PCB (bien respecter les polarités de la batterie) et l'antenne sur l'ESP32C3
@@ -44,6 +44,10 @@ Plaquer au mieux le plastique pour l'ajuster au PCB
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/PCB-Couper-pins.jpg)
 
+- A ce stade vous pouvez ajouter les 2 résistances pour la lecture du niveau de batterie, les câbles sont à souder sur les points IN et GND du régulateur 3,3V et sur le Pin A2/GPIO4 de l'ESP32C3
+
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/Resistances-3.jpg)
+
 - soudez ensuite les câbles avec connecteurs sur la batterie et l'interrupteur, ajuster les longueurs de câble pour pouvoir poser la batterie à coté du boitier et pour le câble de l'interrupteur juste la longueur pour aller au connecteur du PCB 
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/Cablage-batterie-switch.jpg)
@@ -74,3 +78,26 @@ Le montage du PCB est terminé, vous pouvez le tester avant de la monter dans le
 - Le récepteur est monté vous pouvez refermer le capot en rangeant bien les câbles de la batterie et fixer le capot avec 4 vis tête fraisée M1,5x8
 
 ![](https://github.com/Francklin2/RTKanne/blob/main/Images/Boitier-et-capot-finis.jpg)   
+
+
+****Ajout de 2 résistances pour la lecture du niveau de la batterie****
+
+La dernière évolution du projet est l'ajout de la lecture du niveau de la batterie dans l'application (Sonarvision et SWmaps) comme elle n'était pas présente lors de la conception du PCB, il faudra ajouter 2 résistances de 100 Ohms 1% câblées sur le PCB en attendant l'évolution de celui-ci. Ces 2 résistances forment un pont diviseur qui divisent la tension de la batterieie par 2 avant de l'envoyer au Pin A2/GPIO4 de l'ESP32C3 qui lira la tension par son ADC et l'enverra à l'application via Battery Service Bluetooth. Le pont sera connecté après l'interrupteur au niveau de l'entrée IN et GND du régulateur 3,3V.
+
+Voici le schéma modifié avec le pont diviseur
+
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/Schema_X20P_ESP32C3_Vbatt.jpg)
+
+- Pour commencencer relier ensemble un cité des 2 résistances, souder un câble dessus, souder ensuite un cable sur les 2 autres coté des résistances et isolez les soudures avec de la gaine thermo.
+
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/Resistances-1.jpg)
+
+- Protégez ensuite l'ensemble avec de la gaine Thermos
+
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/Resistances-2.jpg)
+
+- Positionnez les résistances entre les régulateur et l'ESP32C3 et soudez les 2 câbles d'entrée du pont diviseur sur IN et GND du régulateur 3,3V et la sortie du pont diviseur sur le Pin A2/GPIO4 de l'ESP32C3.
+
+![](https://github.com/Francklin2/RTKanne/blob/main/Images/Resistances-3.jpg)
+
+Le code dans le dossier XIAO_ESP32C3_Vbatt_V2_2 devra être chargé dans l'ESP32C3 pour utiliser l'option de lecture du niveau de la batterie 
